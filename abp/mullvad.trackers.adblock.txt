@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-11-28 08:00:58 UTC
+! Generated at 2026-11-29 08:00:47 UTC
 ! 
 ! Sources:
 ! https://v.firebog.net/hosts/Easyprivacy.txt
@@ -22198,6 +22198,7 @@
 ||lvivsu.peterhahn.de^
 ||l.voalearningenglish.in^
 ||l.voleousa.com^
+||lv-rdx2-lgtvsdp-com.aws-prd.net^
 ||lvsats.gardner-white.com^
 ||lw.b.inhaabit.com^
 ||l.web.huya.com^
