@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-11-29 08:00:16 UTC
+! Generated at 2026-11-30 08:00:14 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt
 ! 
@@ -744,6 +744,7 @@
 ||royapp.com^
 ||rpofsweden.com^
 ||rpofsweden.se^
+||rqs.eurocampings.se^
 ||rtax.criteo.com^
 ||rumcdn.geoedge.be^
 ||rum-collector-2.pingdom.net^
@@ -751,6 +752,7 @@
 ||rum-reporter-prod.exp.bn.nr^
 ||rum-static.pingdom.net^
 ||runtnc.net^
+||rytics.eurocampings.se^
 ||s0.2mdn.net^
 ||s10.histats.com^
 ||s1.adform.net^
