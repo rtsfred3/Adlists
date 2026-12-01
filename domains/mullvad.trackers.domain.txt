@@ -1,4 +1,4 @@
-# Generated at 2026-11-30 08:00:49 UTC
+# Generated at 2026-12-01 08:00:51 UTC
 # 
 # Sources:
 # https://v.firebog.net/hosts/Easyprivacy.txt
@@ -24024,6 +24024,7 @@ mcs16-normal-no1a.tiktokw.eu
 mcs16-normal-no1a.tiktokw.eu.edgesuite.net
 mcs16-normal-useastred.tiktokw.eu
 mcs16-normal-useastred.tiktokw.eu.edgesuite.net
+mcs16-normal-useastred.tiktokw.eu.homeonair.net
 mcs16-normal-us-ttp.capcutapi.us
 mcs16-normal-ycru.tiktok.com
 mcs.capcutapi.us
@@ -26366,6 +26367,7 @@ mon16-normal-useast5.tiktokv.us
 mon16-normal-useast8.tiktokv.us
 mon16-normal-useast8.us.tiktokv.com
 mon16-normal-useastred.tiktokv.eu
+mon16-normal-useastred.tiktokv.eu.homeonair.net
 mon16-normal-us-ttp2.capcutapi.us
 mon16-normal-us-ttp2.capcutapi.us.edgesuite.net
 mon16-normal-us-ttp.capcutapi.us
@@ -44980,6 +44982,9 @@ vmjdpk.repairclinic.com
 vmsspl.tenamall.co.kr
 vmsxzx.buienradar.nl
 vm.target-video.com
+vmweb-sg.byteoversea.com
+vmweb-sg.byteoversea.com.edgekey.net
+vmweb-va.byteoversea.com
 vmwody.seibu-k.co.jp
 v.myvoleo.com
 vmzqqmlpwwmazjnio.com
