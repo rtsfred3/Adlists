@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-02 08:00:20 UTC
+! Generated at 2026-12-03 08:00:22 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt
 ! 
@@ -109,6 +109,7 @@
 ||0276.casino^
 ||0280.casino^
 ||028426.com^
+||029365amyl.com^
 ||029365amylzz.com^
 ||0293.casino^
 ||0294.casino^
@@ -139,6 +140,7 @@
 ||0358bet.com^
 ||0358.casino^
 ||0359.casino^
+||0365dd.com^
 ||0365nn.com^
 ||0375.casino^
 ||0384.casino^
@@ -270,6 +272,7 @@
 ||10000.casino^
 ||10000fs.casino^
 ||10001mb.com^
+||100029.cc^
 ||1000otzyvov.com^
 ||1000ps.net^
 ||1000shart.xyz^
@@ -774,6 +777,7 @@
 ||198348.gl^
 ||1985.casino^
 ||198-macros.com^
+||198macros.org^
 ||1990.casino^
 ||1995.casino^
 ||1997.casino^
@@ -874,6 +878,7 @@
 ||1w5r.casino^
 ||1wcasino.com^
 ||1.win7sky.com^
+||1winbonus-betting4.ru^
 ||1wincasino-brazil.com^
 ||1-win-casino.in^
 ||1win-casino-india.in^
@@ -1363,6 +1368,7 @@
 ||24.co.za^
 ||24garten.de^
 ||24go.co^
+||24h0ferttaa-cc.top^
 ||24-hourservice.com^
 ||24hr-onlinecasinos.com^
 ||24hstatic.com^
@@ -2988,6 +2994,7 @@
 ||7298.casino^
 ||72a.casino^
 ||72x.casino^
+||7312211422245222224552245593.xyz^
 ||7316.casino^
 ||7318.casino^
 ||7320.casino^
@@ -3230,6 +3237,7 @@
 ||7nb.casino^
 ||7no9.net^
 ||7pass.de^
+||7poly.icu^
 ||7px.casino^
 ||7qk.casino^
 ||7ru.casino^
@@ -3377,6 +3385,8 @@
 ||8535.casino^
 ||8536.casino^
 ||854beezyspin.com^
+||856428.top^
+||8564325.lat^
 ||857235.sbs^
 ||8572.casino^
 ||8574839.com^
@@ -3756,6 +3766,7 @@
 ||98v.casino^
 ||98w.casino^
 ||9900878g7.click^
+||9-9-11.com^
 ||9912.casino^
 ||9916.casino^
 ||9917.casino^
@@ -4714,6 +4725,7 @@
 ||adocean-global.com^
 ||adocean.pl^
 ||adoducvew.com^
+||a-dog.top^
 ||ado.icorp.ro^
 ||adomv.com^
 ||adopdf.shop^
@@ -5824,6 +5836,7 @@
 ||ak-s.tripcdn.com^
 ||aktion-mensch.de^
 ||aktualisierungid.info^
+||akucahkerjo.de^
 ||akupteraz.shop^
 ||akussedu.com^
 ||akwaaba.tv^
@@ -6108,6 +6121,7 @@
 ||amazonhomeloans.com^
 ||amazoninkpublishing.com^
 ||amazonjobvip.com^
+||amazonprime-support.fr^
 ||amazonstocksgo.co^
 ||amazon-tam-match.dotomi.com^
 ||amazontravel.kz^
@@ -6775,6 +6789,7 @@
 ||appfire.app^
 ||appfolio-analytics.com^
 ||appfollow.io^
+||appgerentepjonline.digital^
 ||app.getresponse.com^
 ||app.getsentry.com^
 ||app.gleanin.com^
@@ -7129,6 +7144,7 @@
 ||aspektprava.com^
 ||asperscasino.org^
 ||asphalttechpro.com^
+||aspidgps.com^
 ||aspireglobal.ltd^
 ||aspire.io^
 ||asrelbisaving.com^
@@ -7308,6 +7324,7 @@
 ||a.ucoz.net^
 ||auctionexport.com^
 ||auctionit.vip^
+||auctionoffer.sbs^
 ||auctionrequest.com^
 ||audet.club^
 ||audev.zeit.de^
@@ -7535,6 +7552,7 @@
 ||ax500.casino^
 ||ax82.casino^
 ||axecasino.com^
+||axecasino.io^
 ||axelcasinos.com^
 ||axe-net.com^
 ||axept.io^
@@ -7673,6 +7691,7 @@
 ||azpincocasino.com^
 ||azuravenue.com^
 ||azurcasino2.com^
+||azurcasinos.org^
 ||azurenetfiles.net^
 ||azurevillasibiza.com^
 ||b001.recharge.com^
@@ -7873,6 +7892,7 @@
 ||bankofmaeica.com^
 ||bankonbet-casino.si^
 ||bankrolla.com^
+||bankruptcyrhodeisland.com^
 ||banksecurity.ws^
 ||banksgreenanimals.com^
 ||bannedbook.org^
@@ -8019,10 +8039,12 @@
 ||bdata.at^
 ||bdcode.youke.com^
 ||bdddbw.sbs^
+||bdgar.top^
 ||bdg.com^
 ||bd.haomagujia.com^
 ||bdjr.shop^
 ||bdjs.kaixin100.com^
+||bdll45795280.pro^
 ||bdnurz.com^
 ||bdssports.in^
 ||bdt9.net^
@@ -9189,6 +9211,7 @@
 ||botmind.io^
 ||botnation.ai^
 ||botndm.nl^
+||botodocumnetcode.cfd^
 ||botslab.com^
 ||botsprotection.com^
 ||boudoir.jp^
@@ -9382,6 +9405,7 @@
 ||britishcareercraft.com^
 ||british-casino-bonuses.com^
 ||brittanyday.com^
+||brivano.vu^
 ||br.lk^
 ||brmconfig.com^
 ||brmtusa.com^
@@ -9432,6 +9456,7 @@
 ||browser-updater.com^
 ||browsify.net^
 ||browsiprod.com^
+||brshops26.shop^
 ||brt.pics^
 ||brt-spedizioni.info^
 ||brucebetcasino.ch^
@@ -9481,6 +9506,7 @@
 ||btwoteam.xyz^
 ||btw-zoeken.nl^
 ||btyou.com^
+||btyry.xyz^
 ||bu2.duba.com^
 ||buaya138jackpot.com^
 ||bubbleup.com^
@@ -9869,6 +9895,7 @@
 ||capitol-casino.com^
 ||capmentor.vn^
 ||capping.lemonde.fr^
+||capricecapitalpartners.com^
 ||caprispine.health^
 ||captaincompliance.com^
 ||captaincooks.casino^
@@ -9929,6 +9956,7 @@
 ||carmax.claims^
 ||carmaxclaims.com^
 ||carmenhighschool.org^
+||caroadsafety.org^
 ||caroda.io^
 ||carolannleefoundation.org^
 ||carolina-janssen.nl^
@@ -12070,6 +12098,7 @@
 ||cerc-mq.fr^
 ||cerebral.typn.com^
 ||ceros.com^
+||cerozai.lol^
 ||certificacion-coaching.org^
 ||certificazi.one^
 ||certififiycationedge.vu^
@@ -12242,6 +12271,7 @@
 ||cherokeecasino.com^
 ||cherriestruck.space^
 ||cherrygoldcasino.com^
+||cherry-jackpot-casino.com^
 ||chessabc.com^
 ||chestenechilbi.ch^
 ||chetanpatnaik.com^
@@ -12612,6 +12642,7 @@
 ||click.oneplus.cn^
 ||clickonometrics.com^
 ||clickonometrics.pl^
+||clickopia.app^
 ||click.org^
 ||clickprenota.shop^
 ||click.qianqian.com^
@@ -12674,6 +12705,7 @@
 ||client.perimeterx.net^
 ||clientseoreport.com^
 ||clients-essais-primes.com^
+||client-tangem.com^
 ||client.tonos.gjirafa.tech^
 ||clifads.com^
 ||cliffordunderwood.com^
@@ -12935,6 +12967,7 @@
 ||coinadster.com^
 ||coinank.top^
 ||coinbase.cm^
+||coinbasecustomercare.com^
 ||coinbaseinvestors.ai^
 ||coinbaseonehelp.com^
 ||coinbaseportalaccess.com^
@@ -13043,6 +13076,7 @@
 ||come.to^
 ||comfortdrinkround.world^
 ||comfortinnlaytonutah.com^
+||comicplaycasino.net^
 ||comi-site.website^
 ||comitiumanalytics.com^
 ||comm100.com^
@@ -13082,6 +13116,7 @@
 ||compassion.com^
 ||compass-nav.info^
 ||compell.io^
+||completeverification-info.contact^
 ||complex.com^
 ||compliance-central.com^
 ||compliance-educational-resources.com^
@@ -13118,6 +13153,7 @@
 ||concretewestgj.com^
 ||condenastdigital.com^
 ||conductrics.com^
+||conectarcliente.digital^
 ||conectys.com^
 ||conewagoventures.com^
 ||confection.io^
@@ -13225,6 +13261,7 @@
 ||contactnummers.nl^
 ||contact-retractation.com^
 ||contact-rockstargames.com^
+||conta-pj.app^
 ||contdelivery.com^
 ||contempoconstructiontx.com^
 ||content17.logic4server.nl^
@@ -14129,6 +14166,7 @@
 ||datacamp.com^
 ||datacenter.engineering^
 ||datacentersupport.ph^
+||datacenter-warehousing.com^
 ||dataclub.eu^
 ||dataclust.com^
 ||data.cnn.com^
@@ -14370,6 +14408,7 @@
 ||dear-lottery.in^
 ||dearlottery.in^
 ||dearlottery.tv^
+||deathboundcraft.com^
 ||debloatex.com^
 ||deboraescobar.com^
 ||debounce.io^
@@ -14434,6 +14473,8 @@
 ||deinneueszuhause.de^
 ||dejabrewnh.com^
 ||delar-soft.com^
+||de-lernportal.com^
+||delevent.cc^
 ||deleveroo.com^
 ||delight-vr.com^
 ||deliheritage.com^
@@ -14468,6 +14509,7 @@
 ||deltarealestate.academy^
 ||deltastatesmalltownswatersupply.ng^
 ||deltatrade-dex.com^
+||deltevent.cc^
 ||deltonamovers.com^
 ||deltorres.com^
 ||delucamontagna.com^
@@ -14509,6 +14551,7 @@
 ||depop-verify.shop^
 ||deposit3fvb.casino^
 ||depositwin.com^
+||depredictor.com^
 ||derbi.football^
 ||derby25.dk^
 ||derbyoni.info^
@@ -14695,6 +14738,7 @@
 ||digitalclickstime.com^
 ||digitalcontest.it^
 ||digitalcx.com^
+||digitaldata.works^
 ||digitaleast.mobi^
 ||digitalengine.icu^
 ||digitalepromo.site^
@@ -14750,6 +14794,7 @@
 ||dipf.de^
 ||dipfeed.com^
 ||diplomaticproperties.com^
+||direct45795283.pro^
 ||direct461461.pro^
 ||directadvert.ru^
 ||directcapitalboost.com^
@@ -14979,9 +15024,11 @@
 ||dontexist.net^
 ||dontexist.org^
 ||donutbasefinder.com^
+||donutclientsmods.xyz^
 ||donutclients.net^
 ||donutclients.org^
 ||donutclients.st^
+||donutclients.top^
 ||donutdupe.com^
 ||donutpot.com^
 ||donutsmpcheats.org^
@@ -15233,6 +15280,7 @@
 ||dudespincasino.at^
 ||duelbitscasino.org^
 ||duelzcasino.net^
+||duelz-casino.org^
 ||duelz.com^
 ||duemineral.uk^
 ||dugovicova.sk^
@@ -15435,6 +15483,7 @@
 ||ebanko9.casino^
 ||ebanko.casino^
 ||ebayadservices.com^
+||ebay-app.com^
 ||ebeb.life^
 ||ebedidance.com^
 ||ebertsoft.com^
@@ -15768,6 +15817,8 @@
 ||elon-casino-top.com^
 ||eloqua.com^
 ||e-lotto.be^
+||elrneba.com^
+||elroyale-casino.com^
 ||elroyalecasino.com^
 ||elster-datenerneuerung.cc^
 ||eltiempo.es^
@@ -15888,6 +15939,7 @@
 ||energycasino71.com^
 ||energycasino72.com^
 ||energycasino.com^
+||energycasinos.io^
 ||energycasinos.net^
 ||energycasinos.org^
 ||energyhealingzone.com^
@@ -16196,6 +16248,8 @@
 ||event-en.com^
 ||event-en.de^
 ||eventivite.link^
+||eventmex.com^
+||event-pick.com^
 ||events.bsky.app^
 ||event-scatter.net^
 ||events.cid.samba.tv^
@@ -16211,6 +16265,8 @@
 ||eventtrace.ru^
 ||eventtracker.com^
 ||eventvipcp.com^
+||event-x.cc^
+||eventzones.de^
 ||everad.com^
 ||evercasino.net^
 ||everestads.net^
@@ -16278,6 +16334,7 @@
 ||ex.co^
 ||exe.bid^
 ||execoaudit.com^
+||exec-roblox.com^
 ||exec-roblox.info^
 ||execs.com^
 ||exelate.com^
@@ -16316,6 +16373,7 @@
 ||exponea.com^
 ||exponential.com^
 ||exportdecode.com^
+||exposedrecords.io^
 ||expresar.shop^
 ||expresscps.com^
 ||expresspigeon.com^
@@ -16326,6 +16384,7 @@
 ||ext.frontusercontent.com^
 ||extra-casino2.com^
 ||extrakits.com^
+||extravegascasino.com^
 ||extravpn.info^
 ||extrawatch.com^
 ||extreme-dm.com^
@@ -16500,12 +16559,15 @@
 ||fakespot.com^
 ||fakinthefunk.net^
 ||faktor.mk^
+||falabella-mexico.com^
 ||falhuhna.shop^
 ||fallout24.ru^
 ||fallport.cfd^
 ||fallsviewcasinoresort.com^
 ||falsafekonkour.site^
 ||fambetscasino.com^
+||familyaddons.org^
+||familyloc.fr^
 ||familyorbit.com^
 ||familysearch.org^
 ||family-service.online^
@@ -16703,6 +16765,7 @@
 ||fifa-online.com^
 ||fifa.shopping^
 ||fifty.io^
+||fight-club-casino.org^
 ||fighttime.ru^
 ||figmacat.ru^
 ||figmanets.in^
@@ -16720,6 +16783,7 @@
 ||fileforum.com^
 ||fileguru.com^
 ||filehippo.com^
+||filehost.lol^
 ||filehungry.com^
 ||filemarblegarden.sbs^
 ||filenode.com^
@@ -16785,6 +16849,7 @@
 ||fingerprint.buzz^
 ||fingerprint.com^
 ||fingerprintjs.com^
+||fingerprint.to^
 ||fingerprint-veri.info^
 ||fingersh.com^
 ||fingo-itau-development.com^
@@ -16892,6 +16957,7 @@
 ||f-log-at.grammarly.io^
 ||flooriscoveringworld.com^
 ||floppaclient.com^
+||floppaclient.org^
 ||floridabloghealth.us^
 ||floridalottery.com^
 ||floridarealestate30a.com^
@@ -17762,6 +17828,7 @@
 ||geo.frtya.com^
 ||geo.frtyd.com^
 ||geogrit.com^
+||geo-hub.it^
 ||geo.io^
 ||geoip-api.skypicker.com^
 ||geoip.apps.esign.eu^
@@ -17984,6 +18051,7 @@
 ||ghostclient.net^
 ||ghostdelete.com^
 ||ghostmonitor.com^
+||ghost-new-live.ink^
 ||ghostynetworks.com^
 ||ghotkshop.com^
 ||g.hsw.cn^
@@ -18174,6 +18242,7 @@
 ||goatcounter.com^
 ||goatedcollection.com^
 ||goatzcasino.no^
+||gobeast.bet^
 ||gobgem.com^
 ||go.bishopfox.com^
 ||gobitcoin.info^
@@ -18780,6 +18849,7 @@
 ||hawkeyestatereport.com^
 ||hawk-tech.io^
 ||hawle-kunststoff.de^
+||haxen.sbs^
 ||hayabusamt.com^
 ||hayleymarienorman.com^
 ||hazaratbet.bet^
@@ -18797,6 +18867,7 @@
 ||hbsclubindia.com^
 ||hbsproxy.info^
 ||hb.vntsm.com^
+||hbweb.icu^
 ||hb.wpmucdn.com^
 ||hcfinance.org^
 ||hc.nl^
@@ -19395,6 +19466,7 @@
 ||huuuge.net^
 ||huya.com^
 ||huzur.de^
+||hvaccontractorleads.com^
 ||hvacpik.com^
 ||hvacr.cn^
 ||hw.com^
@@ -19563,6 +19635,7 @@
 ||id653655.shop^
 ||id75425.shop^
 ||id83n7fdn9263ng97f733e.rest^
+||id854239.shop^
 ||id875422.shop^
 ||id89565.cfd^
 ||id89652.cfd^
@@ -19598,6 +19671,7 @@
 ||idol-cut.ru^
 ||id.redhat.com^
 ||idvert.cz^
+||id-vjfh8fh2f.rest^
 ||idylliccreations.net^
 ||iebayi.cc^
 ||ieffects.com^
@@ -19822,6 +19896,7 @@
 ||indobet88play.com^
 ||indoleads.com^
 ||indooratlas.com^
+||indoordata.app^
 ||indown.io^
 ||inds.me^
 ||industrybrains.com^
@@ -19966,6 +20041,7 @@
 ||inja-casinos.com^
 ||injection.chat.ao.com^
 ||injections.readcube.com^
+||injurylawsocal.com^
 ||inkavin.id^
 ||inkbossstudios.com^
 ||inlocomedia.com^
@@ -20205,6 +20281,7 @@
 ||inviso.rampanel.com^
 ||invitation.codes^
 ||invitationmastercard.com^
+||invitefordinnerparty.vu^
 ||invitetracking.com^
 ||invmove.com^
 ||invoice-admin-agency.com^
@@ -20327,6 +20404,7 @@
 ||iriscasino.pro^
 ||irish-casino-bonuses.com^
 ||irishlottery.com^
+||irishluckcasino.net^
 ||iris.tv^
 ||irkaimboeuf.com^
 ||ir.mail.126.com^
@@ -20554,6 +20632,7 @@
 ||j80l.vip^
 ||j87j.vip^
 ||j8j9.casino^
+||j8k4d1m6q2a9s5p3.com^
 ||j93f.vip^
 ||j95s.vip^
 ||j95t.vip^
@@ -20563,6 +20642,7 @@
 ||j99m.vip^
 ||j9track.com^
 ||ja9377.com^
+||jaakcasino.net^
 ||jaarverslagnederlandseloterij.nl^
 ||jabatsoftware.com^
 ||jackpot2.casino^
@@ -20640,6 +20720,7 @@
 ||jads.co^
 ||jadudamobile.com^
 ||ja.gamersky.com^
+||jagexlauncher.net^
 ||jagwaresoftware.com^
 ||jaiydteds.love^
 ||jalebinspice.com^
@@ -20856,6 +20937,7 @@
 ||johanrosenphoto.se^
 ||johnarthurpatrikareas.com^
 ||johnlauder.info^
+||johnsonsvalves.cam^
 ||joigaming.eu^
 ||joinads.me^
 ||joinamzn.com^
@@ -20875,6 +20957,7 @@
 ||joinquest.info^
 ||joinquest.works^
 ||joinsherpa.io^
+||jointaxel.online^
 ||jointhetalent.cfd^
 ||jointhetalent.info^
 ||jointhetalent.works^
@@ -21095,6 +21178,7 @@
 ||justbit16.io^
 ||justbit21.io^
 ||justbit4.io^
+||justbitcasino.io^
 ||justcasino.com^
 ||justcasino.io^
 ||justclick.ru^
@@ -21142,6 +21226,7 @@
 ||kairosfire.com^
 ||kaiu-marketing.com^
 ||kajot-casino.com^
+||kaktuzcasino.net^
 ||kaldata.com^
 ||kalibrate.com^
 ||kalicheat.shop^
@@ -21406,6 +21491,7 @@
 ||kiwisizing.com^
 ||kiwitreasurecasino.nz^
 ||kiyoh.com^
+||kizen.com^
 ||kjgen.com^
 ||kjiwinbank-ebanking-login-online-transfer-support-alert-help.legaton-shop.ru^
 ||kk3377.top^
@@ -21947,6 +22033,7 @@
 ||letnie-okazj342353581.shop^
 ||letnie-okazj342553181.shop^
 ||letsgobok.com^
+||letsgocasino.io^
 ||letskeepyouhealthy.org^
 ||letsupconfig.sbs^
 ||letterinboxhq.com^
@@ -21971,6 +22058,7 @@
 ||lgaming.network^
 ||lgappstv.com^
 ||lgeapi.com^
+||lgpey.help^
 ||lgsmartad.com^
 ||lgsmartplatform.com^
 ||lgtvcommon.com^
@@ -22175,6 +22263,7 @@
 ||littleitalypizzafortwashington.com^
 ||littnetworks.com^
 ||littworkers.com^
+||liv45795275.pro^
 ||liv5781408.pro^
 ||liva-fit.com^
 ||liva-fit.net^
@@ -22211,6 +22300,7 @@
 ||liveline.at^
 ||livelook.com^
 ||liveoakfarmsllc.com^
+||livepackagetracking.com^
 ||livepartners.com^
 ||liveperson.com^
 ||liveperson.net^
@@ -22272,6 +22362,7 @@
 ||lnnk.com^
 ||lnstagram.com^
 ||lnterac-transfer-login.com^
+||lnternacionalconsultaspersonas.site^
 ||lnw.com^
 ||lo4d.com^
 ||loacceleration.com^
@@ -22338,6 +22429,7 @@
 ||log.iflytek.com^
 ||login.1xbet-vcth.top^
 ||login7ff.com^
+||log-in.app^
 ||login-bancoctt.com^
 ||login-drivez.com^
 ||log-ingestion.samsungacr.com^
@@ -22526,6 +22618,7 @@
 ||lotto-thueringen.de^
 ||lotto.web.de^
 ||lottozahlen.at^
+||lotusasiacasino.org^
 ||lotusbet365.com^
 ||lotuseed.com^
 ||louerettes.ch^
@@ -22727,6 +22820,7 @@
 ||lvs.truehits.in.th^
 ||lw1.cdmediaworld.com^
 ||lx167.com^
+||lxi.be^
 ||lxqcgj.com^
 ||lxstat.com^
 ||lybnrt.com^
@@ -23020,6 +23114,7 @@
 ||marathonbet.dk^
 ||marathondataco.com^
 ||marchesi.mx^
+||marcilgestionfinanciere.com^
 ||marcotile.com^
 ||marcprimowarren.com^
 ||mardibet.casino^
@@ -24206,6 +24301,7 @@
 ||mql5.com^
 ||mqtt.us-west-2.prod.console.iot.aws.dev^
 ||mrachvillan.info^
+||mrbetcasino.com^
 ||mrbetcasino.org^
 ||mrbit-casino.com^
 ||mrbonus.com^
@@ -24221,6 +24317,7 @@
 ||mrkt360.ca^
 ||mrm-client.com^
 ||mrmegacasino.org^
+||mrmobicasino.net^
 ||mrmobicasino.org^
 ||mrocasino.com^
 ||mrpdata.net^
@@ -24258,6 +24355,7 @@
 ||msgs.jp^
 ||msgsndr.com^
 ||m.sjzhushou.com^
+||msk-kvm.ru^
 ||mslottery.com^
 ||msltzer.cn^
 ||msmanagementgrp.com^
@@ -24683,6 +24781,7 @@
 ||neattools.org^
 ||neat-url.com^
 ||nebu.com^
+||nebula-client.org^
 ||nebula.org^
 ||necub.com^
 ||nederlandbellen.co^
@@ -24996,6 +25095,7 @@
 ||nift.me^
 ||nifty.com^
 ||nigerianembassycaracas.org^
+||niggersmp.net^
 ||nightcord.st^
 ||nightflamevortex.top^
 ||nighthawkascend.cloud^
@@ -25144,6 +25244,7 @@
 ||nopeincasino-fi.com^
 ||noraink.com^
 ||nordclan.com^
+||nordertextil.de^
 ||nordicbet.com^
 ||nordicbet.dk^
 ||nordslot.com^
@@ -25189,6 +25290,7 @@
 ||nostalgiacasino.ca^
 ||nosto.com^
 ||notabug.org^
+||nota-fical-online.lat^
 ||notaria11medellin.com^
 ||not-a-tracker.jet-stream.com^
 ||notaverage.media^
@@ -25488,6 +25590,7 @@
 ||odinclient.com^
 ||odinclient.dev^
 ||odinclient.st^
+||odinmod.org^
 ||odistatic.net^
 ||od.lk^
 ||odmarketing.cz^
@@ -25508,6 +25611,7 @@
 ||oferta2947xni28j.rest^
 ||oferta38be29o8bwg38.cfd^
 ||oferta4183.rest^
+||oferta672542.icu^
 ||oferta-7281.sbs^
 ||oferta878861.click^
 ||oferta88164313.rest^
@@ -25894,6 +25998,7 @@
 ||opap.gr^
 ||opartssea.com^
 ||opautoclicker.dev^
+||ope45795276.pro^
 ||openadapi.fancydsp.com^
 ||openads.org^
 ||open-adsyield.com^
@@ -26010,6 +26115,7 @@
 ||oq68.com^
 ||oracleinfinity.io^
 ||oraculus.bet^
+||oraculus.live^
 ||orangeads.fr^
 ||orangeassistance.tn^
 ||orangebuddies.com^
@@ -26064,6 +26170,7 @@
 ||osano.com^
 ||osavpn.su^
 ||osbot.net^
+||oscar-spin-casino.org^
 ||oschina.net^
 ||oscilloskope.com^
 ||oshicasinos.net^
@@ -26272,6 +26379,7 @@
 ||pandia.com^
 ||pandjul.com^
 ||pandora188casino.com^
+||panel-aukcje1026.lol^
 ||panelbalonxfs.xyz^
 ||panelclix.nl^
 ||panel-dateintrictional.help^
@@ -26292,6 +26400,7 @@
 ||pantheonsite.io^
 ||panviva.com^
 ||papadedeshop.com^
+||paperlessinvitations.vu^
 ||paqle.dk^
 ||paradiserealestate.de^
 ||paragoncasinoresort.com^
@@ -26874,6 +26983,7 @@
 ||pjatendimento-juridico.pro^
 ||pjatualizacaosegura.live^
 ||pj-beneficio.com^
+||pjchatempresa.com^
 ||pjewelry.com^
 ||pjstat.com^
 ||pjtymy.cn^
@@ -26910,6 +27020,7 @@
 ||pl-625517r251627oferta5345336s444.sbs^
 ||pl-635253846.click^
 ||pl71367.top^
+||pl-7294723.click^
 ||pl73146.top^
 ||pl7324.shop^
 ||pl73462.top^
@@ -26921,6 +27032,7 @@
 ||pl76819.top^
 ||pl-77655.top^
 ||pl7off34243ddads.cfd^
+||pl-80387.click^
 ||pl82133.top^
 ||pl823jx09z2304jy381.shop^
 ||pl83283.top^
@@ -26997,6 +27109,7 @@
 ||play-analytics.com^
 ||playantwatch.com^
 ||playcasino.com^
+||playcasinoonline.ca^
 ||playcasinos.ca^
 ||playcasino.vip^
 ||playcontestofchampions.com^
@@ -27015,6 +27128,7 @@
 ||playfortuna-bqx.top^
 ||playfortunacasino.net^
 ||playfortuna-casino.online^
+||playfortunacasino.org^
 ||playfortuna-dew.top^
 ||playfortuna-egz.top^
 ||playfortuna-fth.top^
@@ -27068,6 +27182,7 @@
 ||playojocasino-de.com^
 ||playojo-casino.net^
 ||playojo.de^
+||playregalcasino.org^
 ||playson.com^
 ||playspielothek.de^
 ||playstake.casino^
@@ -27101,6 +27216,7 @@
 ||plinko.mobi^
 ||plista.com^
 ||plkupteraz76321845326.me^
+||plmrkt.com^
 ||pl-of1cjalnie848284781.sbs^
 ||pl-oferta201859.sbs^
 ||pl-oferta217129.click^
@@ -27115,6 +27231,7 @@
 ||pl-oferta78224.click^
 ||pl-oferta784301099.surf^
 ||pl-oferta7845hf5f.shop^
+||pl-oferta8219319391.sbs^
 ||pl-oferta847583.sbs^
 ||pl-oferta90922750.sbs^
 ||pl-oferta921.top^
@@ -27265,33 +27382,41 @@
 ||polinex.org^
 ||politecnicomayor.edu.co^
 ||politienl.nl^
+||polix.cc^
 ||poll.ai^
 ||polldaddy.com^
 ||pollfish.com^
 ||pollforall.com^
 ||pollo.ai^
 ||pollster.pl^
+||pollymarket.world^
 ||pollywoginabog.net^
 ||polora.top^
 ||polse.us^
 ||polyarush.com^
 ||polyblink.com^
 ||polycasino.com^
+||polycore.cc^
 ||polycore.club^
+||polydep.com^
 ||polydexy.com^
 ||polyfucked.top^
 ||polyfucker.space^
 ||polylook.cc^
+||polymak.cc^
 ||polymarket.casino^
 ||polymarket.com^
+||polymarket-labs.click^
 ||poly-market.top^
 ||polymrkt.cc^
 ||polymusk.net^
 ||polyrnarket.cc^
 ||polyrnarket.vip^
 ||polyspace.cc^
+||polysupport.team^
 ||polywax.net^
 ||polyxchange.net^
+||polyxmarket.com^
 ||pommicasino.fi^
 ||pommicasinos.com^
 ||pommi-casinos.fi^
@@ -27342,6 +27467,7 @@
 ||portal.click-chat.app^
 ||portaldecanjes.click^
 ||portaldigital-br.com^
+||portalempresario.digital^
 ||portal.eu.numbereight.ai^
 ||portal-express.live^
 ||portal-juridico.app^
@@ -27468,6 +27594,7 @@
 ||pr.co^
 ||prconsultancy.org^
 ||prda303.vip^
+||prdect.lat^
 ||prebid.blogcluster.nl^
 ||prebid.cloud^
 ||prebidmanager.com^
@@ -27479,6 +27606,7 @@
 ||precisely.com^
 ||preciso.net^
 ||pred.co^
+||predicate.cc^
 ||predicate.club^
 ||predicate.live^
 ||predicate.world^
@@ -27492,6 +27620,7 @@
 ||predictiveanalyticsworld.com^
 ||predictmex.com^
 ||predicton.org^
+||predictum.cc^
 ||predictum.pro^
 ||predivo.trade^
 ||preds.co^
@@ -27773,6 +27902,7 @@
 ||proxyr.pro^
 ||proxys.io^
 ||proxy.speechkit.io^
+||proxy-store.cc^
 ||proxytunnel.co^
 ||prozhecart.com^
 ||prozhe.download^
@@ -28207,6 +28337,7 @@
 ||qvngxowfmvvu.info^
 ||qw7.casino^
 ||qweas.com^
+||qwfwhg4.lol^
 ||qwjiance.com^
 ||qwkcheckout.com^
 ||qyt5qykw.cn^
@@ -28269,6 +28400,7 @@
 ||rakutenmarketing.com^
 ||ralix39.com^
 ||rallymind.com^
+||ram45795277.pro^
 ||ramenizakaya-himeji.com^
 ||rampanel.com^
 ||rampmetrics.com^
@@ -29104,6 +29236,7 @@
 ||roulettespot.nl^
 ||roulettino-casino.net^
 ||roulettino-casino.org^
+||roundcube.cfd^
 ||roundhousepictures.de^
 ||routekeeper.space^
 ||routeraiders.com^
@@ -29396,6 +29529,7 @@
 ||salesintel.io^
 ||salesloft.com^
 ||salesmanago.pl^
+||salespaginakit.nl^
 ||salesspower.site^
 ||salestrack.app^
 ||salestring.com^
@@ -29428,6 +29562,7 @@
 ||san.aq^
 ||sandata.de^
 ||sandiacasino.com^
+||sandiegomobiletire.com^
 ||sandraschouten.com^
 ||sandsiv.com^
 ||sandwichconscientiousroadside.com^
@@ -29443,6 +29578,7 @@
 ||san-sid.com^
 ||sanskrit.com^
 ||sanspapiers.info^
+||santaclaracountyproperties.com^
 ||santanderarena.cl^
 ||santander-bloquear.com^
 ||sante-vitalite-aide.com^
@@ -29490,6 +29626,7 @@
 ||saxysec.com^
 ||saymedia.com^
 ||saymedia-content.com^
+||sayosay.cc^
 ||sazebetonarme.xyz^
 ||sazehayefooladi.xyz^
 ||sb123-login.mobi^
@@ -29501,6 +29638,7 @@
 ||sbermarketing.ru^
 ||sbetp.com^
 ||sbfplay99.com^
+||sbfundsgenocide.ca^
 ||sb-it-support.com^
 ||sbi-whgp.cfd^
 ||sbmods.top^
@@ -29768,6 +29906,7 @@
 ||seitinloelinsa.com^
 ||sekindo.com^
 ||sekolahkejarpaket.com^
+||selangorstatechessassociation.org^
 ||selected-offers.com^
 ||selectionrocambolesque.fr^
 ||selectmedia.asia^
@@ -30197,6 +30336,7 @@
 ||siftscience.com^
 ||sigaribetkade.com^
 ||sighash.info^
+||sigmaclient.org^
 ||sigma-whatsapp.com^
 ||sigmob.com^
 ||signagewidgets.net^
@@ -30422,6 +30562,7 @@
 ||skyadsmart.com^
 ||skybet.com^
 ||skybingo.com^
+||skybingo.io^
 ||skyblock-addons.com^
 ||sky-borders.com^
 ||skycasino.com^
@@ -30486,6 +30627,7 @@
 ||sloto-cash-casino.com^
 ||slotorado.site^
 ||slotozilla.info^
+||slotplanetcasino.net^
 ||slotplaza.pl^
 ||slotraspa.site^
 ||slotrush1.com^
@@ -30504,6 +30646,7 @@
 ||slottojam23.com^
 ||slottywaycasino.pl^
 ||slotvcasinovip.online^
+||slotwolfcasino.net^
 ||slotzocasino.com^
 ||slovak-casinos.sk^
 ||slovenski-casino.si^
@@ -30643,6 +30786,7 @@
 ||smuk291005.buzz^
 ||smule.com^
 ||smuttecprojects.com^
+||smwes.top^
 ||snabbarecasino.net^
 ||snab-com.com^
 ||snafrique.com^
@@ -30725,6 +30869,7 @@
 ||soft29.com^
 ||softaculous.dev^
 ||softandco.com^
+||softbanana.online^
 ||soft-base.pro^
 ||softcus.net^
 ||softforall.com^
@@ -30745,6 +30890,7 @@
 ||softwareag.com^
 ||softwarecdn.net^
 ||softwarevault.com^
+||softworldinfotech.com^
 ||soful.tattoo^
 ||sohamohammed.info^
 ||sohantraders.com^
@@ -30779,6 +30925,7 @@
 ||soldiercult.ru^
 ||soldierpersonals.com^
 ||soldout.team^
+||solicitatucredionline.click^
 ||solicitudesclientesonline.com^
 ||solidcasinocentral.nl^
 ||solidcasinodesk.nl^
@@ -30838,6 +30985,7 @@
 ||soreto.com^
 ||sorryios.io^
 ||sorteo.cc^
+||sorviro.vu^
 ||soscisurvey.de^
 ||sosla-service.com^
 ||soulapp.cn^
@@ -31008,6 +31156,7 @@
 ||spinrise-casino-si.com^
 ||spinsbrocasino.org^
 ||spinspandacasino.nl^
+||spinsycasino777.com^
 ||spinthewheel.app^
 ||spinthewheel.io^
 ||spintimecasino.net^
@@ -31174,6 +31323,7 @@
 ||sslhe.com^
 ||sso-auth.com^
 ||sso-security.com^
+||sso-setup.com^
 ||sspapi.youxiaoad.com^
 ||ssp-bcc-ads.com^
 ||sspinc.io^
@@ -31298,6 +31448,7 @@
 ||statelinkcdn.com^
 ||statementreaderdownload.com^
 ||stateof212.ru^
+||statestreetadvisers.info^
 ||states-wisconsin-bidlist.com^
 ||states-world.com^
 ||statewarz.lol^
@@ -31442,6 +31593,7 @@
 ||staysuites-homebay.com^
 ||stbid.ru^
 ||stealthpath.space^
+||steam000.com^
 ||steamcollective.world^
 ||steamcommuminty.cam^
 ||steamcommunite.com^
@@ -31923,6 +32075,7 @@
 ||swaga.casino^
 ||swap-byreal.com^
 ||swapnux.com^
+||swatting.wiki^
 ||swazilandscapes.com^
 ||swedencasino.com^
 ||swedishcasinobonuses.com^
@@ -32035,6 +32188,7 @@
 ||synovus.top^
 ||synthetix.com^
 ||syracusehousepainters.com^
+||syscrv2.com^
 ||sysdig.com^
 ||sysinfotools.com^
 ||sysomos.com^
@@ -32168,6 +32322,7 @@
 ||tallywhatsapp.in^
 ||talmorvexa.world^
 ||talview.com^
+||talvoremp.com^
 ||tamedia.click^
 ||tamil.bid^
 ||tamoco.com^
@@ -32245,6 +32400,7 @@
 ||tavareslopes.adv.br^
 ||tavel.in^
 ||tavlok.horse^
+||tavor.sbs^
 ||tawk.help^
 ||tawk.to^
 ||taxassessment.cyou^
@@ -32488,6 +32644,7 @@
 ||tf2play.ru^
 ||tfaforms.com^
 ||tfdl.net^
+||tffblpxlc.com^
 ||tf-info.com^
 ||t.flickr.com^
 ||tfphoto.com^
@@ -32603,6 +32760,7 @@
 ||thepullmanfolkestone.com^
 ||therapist.net^
 ||theraptormedia.com^
+||therapygeorgia.com^
 ||therealbackporch.com^
 ||theresegodthelp.nl^
 ||therewardinglocker.com^
@@ -32759,6 +32917,7 @@
 ||tipwin.dk^
 ||tirzahollenhorst.com^
 ||titanads2.com^
+||titanbetcasino.org^
 ||titan.com^
 ||titancyberdesk.com^
 ||titanembeds.com^
@@ -32774,6 +32933,7 @@
 ||tj.ali213.net^
 ||tjalliencoaching.nl^
 ||tjconsultingservices.com^
+||tjcr45795281.pro^
 ||tjekditnet.dk^
 ||tjorven.nl^
 ||tjsnationwideroadsideservice.com^
@@ -32969,6 +33129,7 @@
 ||topstukkendepodcast.nl^
 ||topstyle.me^
 ||toptracker.ru^
+||topup-center.com^
 ||topup-diamonds.com^
 ||topwagerz.casino^
 ||topwidgets.com^
@@ -32985,6 +33146,7 @@
 ||totallao.com^
 ||totalpower.nl^
 ||totalshareware.com^
+||total-sitevv.lol^
 ||totebagsforwork.com^
 ||toto-data.com^
 ||toto.nl^
@@ -33151,6 +33313,7 @@
 ||trafficsecrets.com^
 ||trafficstars.com^
 ||trafico.prensaiberica.es^
+||traficsrfdi.cc^
 ||trainingcreatively.com^
 ||tralalarkefe.com^
 ||tranoeihs-tl.com^
@@ -33401,6 +33564,7 @@
 ||truvid.com^
 ||trxusdt.vip^
 ||trybento.co^
+||tryclix.com^
 ||tryonyxfinancial.info^
 ||tryrealtimemonitoring.org^
 ||tryzens-analytics.com^
@@ -33705,6 +33869,7 @@
 ||uniconsent.com^
 ||unicorncasino.link^
 ||unicrane.com^
+||unifonic.com^
 ||unilevernotices.com^
 ||unimhk.com^
 ||uninstalltooll.ru^
@@ -33721,6 +33886,7 @@
 ||unique-casino-be.com^
 ||uniquecasino.com^
 ||unique-casino-nl.com^
+||uniquecasinowin.net^
 ||unir.net^
 ||unitadrentals.com^
 ||unitedfundingwave.com^
@@ -33796,6 +33962,7 @@
 ||upoint.id^
 ||uppdw.sbs^
 ||uppromote.com^
+||uppulse.xyz^
 ||up.qingdaonews.com^
 ||upravel.com^
 ||uprive.com^
@@ -34032,6 +34199,7 @@
 ||valci.store^
 ||valconmasonry.com^
 ||valdeaisne.co^
+||valethosting.com^
 ||valhallacasino.dk^
 ||validacaoempresas.click^
 ||validacaoempresas.info^
@@ -34667,6 +34835,7 @@
 ||vtivision-fi.com^
 ||vtp-polymer.ru^
 ||vuc.casino^
+||vuefax.com^
 ||vuegebjexe.click^
 ||vuelogix.ai^
 ||vulidity.de^
@@ -34693,7 +34862,9 @@
 ||vwwv-icloud.com^
 ||vwwv-roblox.co^
 ||vxcash.net^
+||vygaming-id.com^
 ||vypusk.kz^
+||vyxnaro.vu^
 ||w0wtrackex.com^
 ||w1996.casino^
 ||w1.gskwai.com^
@@ -35014,10 +35185,12 @@
 ||wenxuecity.com^
 ||weplananalytics.com^
 ||weply.chat^
+||werexo.com^
 ||werkenbijcompanyinfo.nl^
 ||werkenbijeuroforum.nl^
 ||werkendoejebij.nl^
 ||westat.com^
+||westcasino.io^
 ||westcodex.com^
 ||westernfuturebnk.com^
 ||westernreigns.com^
@@ -35051,6 +35224,7 @@
 ||wg-casino.net^
 ||wgizz.top^
 ||w-group.shop^
+||whafsyetwepp.cyou^
 ||whafwl.com^
 ||whale-alert.art^
 ||whale.camera^
@@ -35186,6 +35360,7 @@
 ||wincasinos.nl^
 ||windcreekcasino.com^
 ||windefender.net^
+||windettacasino.io^
 ||windows12.download^
 ||windows12download.net^
 ||windows12.io^
@@ -35548,6 +35723,7 @@
 ||xmsqz.com^
 ||xmt.paze.com^
 ||xn--0xccooxxoc0049-microsofterrorfound-virsfoud-sqi87534a.ph^
+||xn--0xccoxxoc0049-micrsofterrorfound-virusfound-pnko.ph^
 ||xn--90aguaqgfu.xn--p1ai^
 ||xn----9sbhgocsfmg4a1kfg.xn--p1ai^
 ||xn--bestattungshaussd-i3b.net^
@@ -35579,6 +35755,7 @@
 ||xp3366.com^
 ||xplorium.ru^
 ||xplosion.de^
+||x-predict.cc^
 ||xprodev.com^
 ||x-productionworkspace.rumemberslogin^
 ||xray-superpixel.com^
@@ -35696,6 +35873,7 @@
 ||yeabble.com^
 ||yeah.net^
 ||yea.uploadimagex.com^
+||yebocasino.io^
 ||yeccoblockchain.com^
 ||yeelight.com^
 ||yek1.bet^
@@ -35787,6 +35965,7 @@
 ||yooli.com^
 ||yoqceqmcqoosawsu.com^
 ||yorkvillemarketing.net^
+||yornixa.cfd^
 ||yotpo.com^
 ||yottagames.com^
 ||you1ad.com^
@@ -36168,6 +36347,7 @@
 ||zoomeye.ai^
 ||zoom.info^
 ||zoominfo.com^
+||zophirenthium.pro^
 ||zorpia.com^
 ||zotabetcasino.org^
 ||zotabox.com^

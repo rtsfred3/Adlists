@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-02 08:00:18 UTC
+! Generated at 2026-12-03 08:00:20 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
 ! 
