@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-03 08:00:19 UTC
+! Generated at 2026-12-04 08:00:23 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt
 ! 
@@ -215,7 +215,6 @@
 ||biowebb-data.s3.amazonaws.com^
 ||bitstarz.com^
 ||b.ns1p.net^
-||bongeo.bonad.io^
 ||booli.containers.piwik.pro^
 ||booli-logger.prod.booli.se^
 ||boost-cdn.manatee.dk^
@@ -414,7 +413,6 @@
 ||digidip.net^
 ||digitalaudience.io^
 ||digitaliseringsinitiativet.se^
-||di.insplanet.com^
 ||dinapengar.compricer.se^
 ||dl.episerver.net^
 ||dmcdn.yieldbird.com^
@@ -458,7 +456,6 @@
 ||exitintel.com^
 ||expo.ads.ramsalt.com^
 ||external.reseguiden.se^
-||extern.prisjakt.nu^
 ||ext.track.tappx.com^
 ||ezodn.com^
 ||ezoicanalytics.com^
@@ -466,7 +463,6 @@
 ||fastlane.rubiconproject.com^
 ||f.convertkit.com^
 ||feedads.feedblitz.com^
-||feed.aservice.tools^
 ||findbetterresults.com^
 ||flag.lab.eu.amplitude.com^
 ||flow.aquaplatform.com^
@@ -529,7 +525,6 @@
 ||images-ads.aland.com^
 ||images.passendo.com^
 ||img06.en25.com^
-||img.ascontentcloud.com^
 ||img.upsales.com^
 ||impr.adservicemedia.dk^
 ||improvedigital.com^
@@ -596,7 +591,6 @@
 ||log-api.newrelic.com^
 ||log.cookieyes.com^
 ||log.medietall.no^
-||logs.spilgames.com^
 ||logx.optimizely.com^
 ||look.ufinkln.com^
 ||ls.dycdn.net^
@@ -711,7 +705,6 @@
 ||publish.ne.cision.com^
 ||pushcrew.com^
 ||push-notifications.top^
-||pxl.host^
 ||r1.ddlnk.net^
 ||rabble-res.cloudinary.com^
 ||recirculation.spot.im^
@@ -920,7 +913,6 @@
 ||tm.tradetracker.net^
 ||t.myvisitors.se^
 ||to.getnitropack.com^
-||tools.ascontentcloud.com^
 ||tools.tradedoubler.com^
 ||toppmarkensverige.com^
 ||tourn.co^
@@ -1133,7 +1125,6 @@
 ||www.adsnet.se^
 ||www.alphalete.com.se^
 ||www.anrdoezrs.net^
-||www.aservice.tools^
 ||www.awin1.com^
 ||www.awltovhc.com^
 ||www.blogtoplist.se^
