@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-04 08:00:32 UTC
+! Generated at 2026-12-05 08:00:29 UTC
 ! 
 ! Sources:
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt
@@ -22,6 +22,7 @@
 ||3px.axp.amazon-adsystem.com^
 ||3rdupgrade.pandora.xiaomi.com^
 ||5-c3.bigdata.ctc.neo.xiaomi.com^
+||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||a4.bing.com^
 ||aan.amazon.co.jp^
 ||aan.amazon.com^
@@ -268,7 +269,6 @@
 ||ads-va.business-tiktok.com^
 ||ads-va.tiktok.com^
 ||adsyndication.msn.com^
-||adsyndication.msn.com.nsatc.net^
 ||ads.z.data.roku.com^
 ||ad.tiktok.tv^
 ||ad.tiktokv.com^
@@ -747,7 +747,6 @@
 ||c1.microsoft.com^
 ||c3-bgp.pandora.xiaomi.com^
 ||c3mini.pandora.xiaomi.com^
-||c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net^
 ||ca-ad-lgsmartad-com.aws-prd.net^
 ||cache.datamart.windows.com^
 ||cac-visio-telemetry.officeapps.live.com^
@@ -904,6 +903,7 @@
 ||cloudconf-app-la.heytapmobile.com^
 ||cloudconf-app-lb.heytapmobile.com^
 ||cloudconf-app-lk.heytapmobile.com^
+||cloudconf-app-lu.heytapmobile.com^
 ||cloudconf-app-ly.heytapmobile.com^
 ||cloudconf-app-ma.heytapmobile.com^
 ||cloudconf-app-md.heytapmobile.com^
@@ -1003,7 +1003,6 @@
 ||commerce.bing.com^
 ||co-monitor-stsdk.vivoglobal.com^
 ||confiant.msn.com^
-||config.fp.measure.office.com.homeonair.net^
 ||conf-in-dc.heytapdl.com^
 ||conf-in-dc.heytapmobile.com^
 ||conf-sg-dc.heytapdl.com^
@@ -1138,7 +1137,6 @@
 ||dev.market.n.xiaomi.com^
 ||dev.staging.api.developer.n.xiaomi.com^
 ||d.g.mi.com^
-||dhfsf.oppomobile.com^
 ||dhfs-id.heytapimage.com^
 ||dhfs-id.oppomobile.com^
 ||dhfs-in.heytapimage.com^
@@ -1205,8 +1203,6 @@
 ||ec-ad-lgsmartad-com.aws-prd.net^
 ||ec-info-lgsmartad-com.aws-prd.net^
 ||ec-rdx2-lgtvsdp-com.aws-prd.net^
-||ecs.nel.measure.office.net.edf.fr^
-||ecs.nel.measure.office.net.grt.edf.fr^
 ||ecs.nel.measure.office.net.homeonair.net^
 ||ee-ad-lgsmartad-com.aws-prd.net^
 ||ee-info-lgsmartad-com.aws-prd.net^
@@ -1297,7 +1293,6 @@
 ||excelonline.nel.measure.office.net.homeonair.net^
 ||excel-telemetry.officeapps.live.com^
 ||excel-telemetry.wac.trafficmanager.net^
-||exo.nel.measure.office.net.homeonair.net^
 ||experiments.apple.com^
 ||experiments.apple.com.edgekey.net^
 ||ex-romsp-unifyconfig.vivoglobal.com^
@@ -1698,6 +1693,7 @@
 ||in-apport-stsdk.vivoglobal.com^
 ||in-apppnrt-stsdk.vivoglobal.com^
 ||in-appprt-stsdk.vivoglobal.com^
+||in-asimov-leafs-events-data.trafficmanager.net^
 ||in-cfg-stsdk.vivoglobal.com^
 ||in-cota.vivoglobal.com^
 ||in-ctdbonrt-stsdk.vivoglobal.com^
@@ -1731,6 +1727,8 @@
 ||in-rdx2-lgtvsdp-com.aws-prd.net^
 ||in-rt-stsdk.vivoglobal.com^
 ||insights.video.a2z.com^
+||in-st-exappupgrade.vivoglobal.com^
+||in-stsdk.vivoglobal.com^
 ||internalcheck.apple.com^
 ||in-third-appstore.vivoglobal.com^
 ||in-timesync.vivoglobal.com^
@@ -1810,7 +1808,6 @@
 ||jscatch-sg-frontend.heytapmobile.com^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
-||js.monitor.azure.com.homeonair.net^
 ||jupiter.intl.sys.miui.com^
 ||jupiter.rus.sys.miui.com^
 ||jupiter.sys.miui.com^
@@ -1933,7 +1930,6 @@
 ||ln-ring.msedge.net^
 ||location16-normal-useastred.tiktokw.eu^
 ||location.capcutapi.us^
-||location-i18n.tiktok.com^
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location.live.net^
@@ -2887,9 +2883,11 @@
 ||pe-st-sl.vivoglobal.com^
 ||pg-ad-lgsmartad-com.aws-prd.net^
 ||pgtbr1-excel-telemetry-vip.officeapps.live.com^
+||pgtbr1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgtbr2-excel-telemetry-vip.officeapps.live.com^
 ||pgtbr2-word-telemetry-vip.officeapps.live.com^
 ||pgtca1-excel-telemetry-vip.officeapps.live.com^
+||pgtca1-word-telemetry-vip.officeapps.live.com^
 ||pgteu1-excel-telemetry-vip.officeapps.live.com^
 ||pgteu1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgteu1-word-telemetry-vip.officeapps.live.com^
@@ -3122,6 +3120,7 @@
 ||rtlog16-platform-useast5.us.tiktokv.com^
 ||rtlog16-tmp-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-alisg.tiktokv.com^
+||rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||rtlog17-normal.tiktokv.com^
 ||rtlog17-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-useast2a.tiktokv.com^
@@ -3226,7 +3225,6 @@
 ||ru-rdx2-lgtvsdp-com.aws-prd.net^
 ||ru-register.xmpush.global.xiaomi.com^
 ||ru-romsp-unifyconfig.vivoglobal.com^
-||ru-rt-stsdk.vivoglobal.com^
 ||rus.foreign.coloros.com^
 ||rus.miui.com^
 ||rus-service-eu.allawnos.com^
@@ -3713,6 +3711,7 @@
 ||tr-info-lgsmartad-com.aws-prd.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
+||t-ring-fallback-s2.msedge.net^
 ||t-ring.msedge.net^
 ||t-ring-s2.msedge.net^
 ||t-ring-trafficshield.msedge.net^
@@ -3812,8 +3811,6 @@
 ||unagi-na.amazon.com^
 ||update.avlyun.sec.miui.com^
 ||upgrade.pandora.xiaomi.com^
-||upload2.fp.measure.office.com.homeonair.net^
-||upload.fp.measure.office.com.homeonair.net^
 ||upu.samsungelectronics.com^
 ||ureca.samsungapps.com^
 ||us1-excel-telemetry.officeapps.live.com^
@@ -3832,9 +3829,7 @@
 ||userid.xiaomi.com^
 ||userprofile.push.heytapmobi.com^
 ||us-info-lgsmartad-com.aws-prd.net^
-||us-mesh-events-data-leafs.trafficmanager.net^
 ||us-rdx2-lgtvsdp-com.aws-prd.net^
-||us-report.gras.samsungdm.com^
 ||us.tv.global.mi.com^
 ||u-th.cpc.heytapmobile.com^
 ||utm.sankei.jp.msn.com^

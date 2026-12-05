@@ -1,4 +1,4 @@
-# Generated at 2026-12-04 08:00:56 UTC
+# Generated at 2026-12-05 08:00:51 UTC
 # 
 # Sources:
 # https://v.firebog.net/hosts/Easyprivacy.txt
@@ -175,6 +175,7 @@
 71-177.net.jumia.ma
 71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr
 757d.pandasuite.io
+75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 76ef.pandasuite.io
 7701534.emails.tntdrama.com
 771fnypadw0j.pt.themoneytizer.com
@@ -4838,7 +4839,6 @@ ads-us-west-2.delivery.roku.com
 ads-va.business-tiktok.com
 ads-va.tiktok.com
 adsyndication.msn.com
-adsyndication.msn.com.nsatc.net
 ads.z.data.roku.com
 ad.takasu.co.jp
 adtarget.barcainnovationhub.com
@@ -9017,7 +9017,6 @@ c319tpiw462o.segops.madisonspecs.com
 c3-bgp.pandora.xiaomi.com
 c3metrics.medifast1.com
 c3mini.pandora.xiaomi.com
-c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 c4c9.pandasuite.io
 c4cm.actonservice.com
 c4contexture.actonservice.com
@@ -9810,6 +9809,7 @@ cloudconf-app-kz.heytapmobile.com
 cloudconf-app-la.heytapmobile.com
 cloudconf-app-lb.heytapmobile.com
 cloudconf-app-lk.heytapmobile.com
+cloudconf-app-lu.heytapmobile.com
 cloudconf-app-ly.heytapmobile.com
 cloudconf-app-ma.heytapmobile.com
 cloudconf-app-md.heytapmobile.com
@@ -10298,7 +10298,6 @@ confiant.msn.com
 confidencetalks.com
 configchain.com
 configcontrol.com
-config.fp.measure.office.com.homeonair.net
 configure.adlermode.com
 conf-in-dc.heytapdl.com
 conf-in-dc.heytapmobile.com
@@ -12291,7 +12290,6 @@ dh0c1bz67fuho.cloudfront.net
 d.haberler.com
 dharmabrats.com
 dhdaa.duke.edu
-dhfsf.oppomobile.com
 dhfs-id.heytapimage.com
 dhfs-id.oppomobile.com
 dhfs-in.heytapimage.com
@@ -13300,8 +13298,6 @@ economicadvantage.midamerican.com
 economies.adp.ca
 economysoil.com
 ec-rdx2-lgtvsdp-com.aws-prd.net
-ecs.nel.measure.office.net.edf.fr
-ecs.nel.measure.office.net.grt.edf.fr
 ecs.nel.measure.office.net.homeonair.net
 ec.thredup.com
 ecu.hagerty.com
@@ -14690,7 +14686,6 @@ eximius.epoise.com
 exitachieve.myre.io
 exitblocked.com
 exmeqy.smartbuyglasses.de
-exo.nel.measure.office.net.homeonair.net
 expansioneggnog.com
 experianmatch.info
 experience2013.elliemae.com
@@ -18307,6 +18302,7 @@ in-apponrt-stsdk.vivoglobal.com
 in-apport-stsdk.vivoglobal.com
 in-apppnrt-stsdk.vivoglobal.com
 in-appprt-stsdk.vivoglobal.com
+in-asimov-leafs-events-data.trafficmanager.net
 inbound-analytics.pixlee.co
 in.brilliant.org
 in-business.vodafone.com
@@ -19241,6 +19237,8 @@ install.playgpl.com
 install.pranavconstructions.com
 install.xchange.sabx.com
 instantfox.co
+in-st-exappupgrade.vivoglobal.com
+in-stsdk.vivoglobal.com
 insulatech.com
 insurance.alliant.com
 insurance.caainsurancecompany.com
@@ -19843,7 +19841,6 @@ jscoinminer.com
 jshkyh.29cm.co.kr
 jslog.post.cz
 js.monitor.azure.com
-js.monitor.azure.com.homeonair.net
 jsomtq.telescope.com
 jspqms.bellevue-ferienhaus.de
 js.verisoul.ai
@@ -21570,7 +21567,6 @@ local-shares.ri.la
 locateskill.com
 location16-normal-useastred.tiktokw.eu
 location.capcutapi.us
-location-i18n.tiktok.com
 location-i18n.tiktokv.com
 location-ie.tiktokv.eu
 location.imsmetals.com
@@ -28632,9 +28628,11 @@ pgs.corporatetravelcommunity.com
 pgs.farmprogress.com
 pgt1.voyage-prive.es
 pgtbr1-excel-telemetry-vip.officeapps.live.com
+pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 pgtbr2-excel-telemetry-vip.officeapps.live.com
 pgtbr2-word-telemetry-vip.officeapps.live.com
 pgtca1-excel-telemetry-vip.officeapps.live.com
+pgtca1-word-telemetry-vip.officeapps.live.com
 pgteu1-excel-telemetry-vip.officeapps.live.com
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 pgteu1-word-telemetry-vip.officeapps.live.com
@@ -30651,6 +30649,7 @@ rtlog16-normal-zr-useast1a.tiktokv.com
 rtlog16-platform-useast5.us.tiktokv.com
 rtlog16-tmp-normal-useast1a.tiktokv.com
 rtlog17-normal-alisg.tiktokv.com
+rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 rtlog17-normal.tiktokv.com
 rtlog17-normal-useast1a.tiktokv.com
 rtlog17-normal-useast2a.tiktokv.com
@@ -30801,7 +30800,6 @@ ruralrobin.com
 ru-rdx2-lgtvsdp-com.aws-prd.net
 ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
-ru-rt-stsdk.vivoglobal.com
 ru-ru.siemensplmevents.com
 rus.foreign.coloros.com
 rus.miui.com
@@ -42559,6 +42557,7 @@ tr.info.vip-mag.co.uk
 tr.info.webikeo.fr
 t-ring-fallback.msedge.net
 t-ring-fallbacks1.msedge.net
+t-ring-fallback-s2.msedge.net
 t-ring.msedge.net
 t-ring-s2.msedge.net
 t-ring-trafficshield.msedge.net
@@ -44106,9 +44105,7 @@ upeayz.eksisozluk.com
 upfmqr.carmensteffens.com.br
 upgrade.pandora.xiaomi.com
 upgradeyoga.com
-upload2.fp.measure.office.com.homeonair.net
 upload.euleriancdn.net
-upload.fp.measure.office.com.homeonair.net
 uppbrl.thomassabo.com
 uppitytime.com
 upqmpu.leasingtime.de
@@ -44214,7 +44211,6 @@ usingyourcard.americanexpress.co.uk
 us.lucanet.com
 us-marketing.roxtec.com
 us.mattamyhomes.com
-us-mesh-events-data-leafs.trafficmanager.net
 usmetric.rediff.com
 us.micardapi.micloud.xiaomi.net.iberostar.com
 us.noteapi.micloud.xiaomi.net.iberostar.com
@@ -44223,7 +44219,6 @@ usnvuj.skillfactory.ru
 us.onkyo.actonservice.com
 us.pdc.micloud.xiaomi.net.iberostar.com
 us-rdx2-lgtvsdp-com.aws-prd.net
-us-report.gras.samsungdm.com
 us.ricoh-usa.com
 usr.interactiveone.com
 usrkrz.zdravcity.ru
