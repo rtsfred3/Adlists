@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-06 08:00:46 UTC
+! Generated at 2026-12-07 08:00:34 UTC
 ! 
 ! Sources:
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt
