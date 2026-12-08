@@ -1,4 +1,4 @@
-# Generated at 2026-12-07 08:00:28 UTC
+# Generated at 2026-12-08 08:00:18 UTC
 # 
 # Sources: https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt
 # 
@@ -107,6 +107,7 @@
 0266.casino
 0269.casino
 0272.casino
+0273659.com
 0276.casino
 0280.casino
 028426.com
@@ -142,6 +143,7 @@
 0358.casino
 0359.casino
 0365dd.com
+0365gg.com
 0365nn.com
 0375.casino
 0384.casino
@@ -530,6 +532,7 @@
 132.casino
 132v.casino
 13367722.com
+13367788.com
 13368899.com
 1336.casino
 1336ooo4.com
@@ -783,6 +786,7 @@
 1985.casino
 198651.xyz
 198-macros.com
+198macros.org
 1990.casino
 1995.casino
 1997.casino
@@ -1164,6 +1168,7 @@
 20a.casino
 20b.casino
 20betcasinocz.cz
+20betcasino.io
 20bet-onlinecasino.com
 20bet.partners
 20c.casino
@@ -1209,6 +1214,7 @@
 21privecasino.net
 21pron.com
 21q.casino
+21redcasino.org
 21stcenturytoys.com
 21t.casino
 21u8.casino
@@ -1874,6 +1880,7 @@
 365648.top
 365649.top
 365650.top
+365655.top
 365656.top
 365657.top
 365660.top
@@ -3350,6 +3357,8 @@
 82u.casino
 8301l.casino
 8304.casino
+8312211422245222224552245596.biz
+8312211422245222224552245597.biz
 8312.casino
 83250586365.com
 8335.casino
@@ -4325,6 +4334,7 @@ ad.cctv.com
 adcell.com
 adcell.de
 ad-center.com
+adchillin.top
 adcitrus.com
 adclickad.com
 adcolony.com
@@ -4561,6 +4571,7 @@ admin.pubwise.io
 admin.trackingmore.net
 admiralbet.de
 admiralife.com
+admiralsharkcasino.org
 admiralx-897.top
 admiralx-aep.top
 admiralx-ahs.top
@@ -4733,6 +4744,7 @@ adobe.tt.omtrdc.net
 adocean-global.com
 adocean.pl
 adoducvew.com
+a-dog.top
 ado.icorp.ro
 adomv.com
 adopdf.shop
@@ -5649,6 +5661,7 @@ agitanews.net
 agle21xe2anfddirite.com
 aglimitless.com
 agluona.lt
+agma-analytics.de
 agnitas.ag
 agnitas.de
 agof.de
@@ -7025,6 +7038,7 @@ arisawaonline.com
 aristocrat.com
 ariva-services.de
 arjenlievers.nl
+arkadacasino-0k92m.top
 arkadacasinos.games
 arkadium.com
 arkadiumhosted.com
@@ -7569,6 +7583,7 @@ awxcdn.com
 ax500.casino
 ax82.casino
 axecasino.com
+axecasino.io
 axelcasinos.com
 axe-net.com
 axept.io
@@ -7738,6 +7753,7 @@ b35cc.com
 b35oo.com
 b35r.com
 b35xxx.com
+b3659.com
 b4392.casino
 b61.casino
 b63.casino
@@ -7908,6 +7924,7 @@ bankofamericalivesupport.com
 bankofmaeica.com
 bankonbet-casino.si
 bankrolla.com
+bankruptcyrhodeisland.com
 banksecurity.ws
 banksgreenanimals.com
 bannedbook.org
@@ -7981,6 +7998,7 @@ batiarascoedesign.com
 batik123.info
 bauforge.com
 bauprofis.eu
+bau-sv.org
 bayard.io
 bayareainsurance.info
 bayareakajabe.com
@@ -8068,6 +8086,7 @@ beachfront.io
 beachvibesnow.com
 beaconbank.jp
 beacon.by
+beacon-demo.app
 beaconedge.com
 beaconforms.com
 beaconinside.com
@@ -8129,6 +8148,7 @@ beeline.ru
 beemray.com
 beepbeepcasino29.com
 beepbeep-casino.de
+beepbeepcasino.io
 beeroot.io
 beesads.com
 beesandhoneymusic.com
@@ -8345,6 +8365,7 @@ bet83058.com
 bet83064.com
 bet90forward.app
 bet90forward.win
+bet9815.com
 beta666888.cc
 beta-ai.mobilenow.ru
 betads.xyz
@@ -8684,6 +8705,7 @@ bingo-101.click
 bingo4dseet.top
 bingoal.be
 bingoalcasino.be
+bingoaliens.net
 bingoal.nl
 bingoaovivo14.net
 bingoballroom.com
@@ -8693,15 +8715,20 @@ bingoblitz.com
 bingocafecasino.com
 bingo.com
 bingo.dk
+bingoemcasa15.com
 bingoemcasa16.com
 bingoemcasa7.com
 bingoemcasa8.com
 bingoemcasa9.com
+bingoireland.org
 bingoirish.org
+bingoloft.org
 bingoplus.com
 bingoplus.net
 bingoplus.ph
 bingoplus.pro
+bingostorm.net
+bingostreet.org
 bingoxl.nl
 bingwangpco.com
 binkies3d.com
@@ -9241,6 +9268,7 @@ bounty-casino67.com
 bountysource.com
 boutiquesoleil.fr
 bouwcomplex.nl
+bovadacasino.io
 bovatech.cc
 bovetewa.com
 bovoda.com
@@ -9605,6 +9633,7 @@ business-gemini.com
 businessguidesforsales.com
 business-hub-agency.com
 business-ia.fr
+business-manage-agency.com
 businesspartnerpage.com
 businessroadtoexpansion.com
 businessroadtogrowth.com
@@ -9906,6 +9935,7 @@ capitol-casino.com
 capmentor.vn
 capping.lemonde.fr
 caprenewquanti.com
+capricecapitalpartners.com
 caprispine.health
 captaincompliance.com
 captaincooks.casino
@@ -12282,6 +12312,7 @@ cherisasandrow.com
 cherokeecasino.com
 cherriestruck.space
 cherrygoldcasino.com
+cherry-jackpot-casino.com
 chessabc.com
 chestenechilbi.ch
 chetanpatnaik.com
@@ -12767,6 +12798,7 @@ cloud9vizionsolutions.com
 cloudaccess.host
 cloudaccounting.ae
 cloudad.asia
+cloudaipartner.com
 cloudata.pe
 cloudbae.cn
 cloudbet.com
@@ -13647,6 +13679,7 @@ crazyfb.shop
 crazyhotchicken.net
 crazypianoswebshop.nl
 crazyshit.com
+crazystarcasino.org
 crdrjs.info
 creatday.com
 created.app
@@ -13689,6 +13722,7 @@ creditfreescore.com
 creditreform.de
 creditsafe.com
 creditscolombia.com
+creditstatusupdater.com
 creditsuisse-verify-abnamro.ph
 creepexplosiondarknight.com
 creepy-frame.com
@@ -13712,6 +13746,7 @@ cristalam.com
 cristalixmine.ru
 criteo.com
 criteo.net
+criticalsatellites.com
 criticity.org
 crm4d.com
 crm-analytics.imweb.ru
@@ -14438,6 +14473,7 @@ deapi.afreecatv.com
 dear-lottery.in
 dearlottery.in
 dearlottery.tv
+deathboundcraft.com
 debloatex.com
 deboraescobar.com
 debounce.io
@@ -14966,6 +15002,7 @@ dobeqnesmot.cc
 dobnews.net
 dobre-pozycjonowanie.pl
 doc-ads.ru
+docbolotov.ru
 docebosaas.com
 doceditor.in
 doceditorinc.com
@@ -15059,9 +15096,11 @@ dontexist.net
 dontexist.org
 dontkyc.me
 donutbasefinder.com
+donutclientsmods.xyz
 donutclients.net
 donutclients.org
 donutclients.st
+donutclients.top
 donutdupe.com
 donutpot.com
 donutsmpcheats.org
@@ -15115,6 +15154,7 @@ doughglide.org
 douglasdynarnics.com
 doumob.com
 douyin.com
+dovecasino.net
 dov-e.com
 dovgertz.com
 downholeinjection.com
@@ -15861,6 +15901,7 @@ elonbetfuncasino.com
 elon-casino-top.com
 eloqua.com
 e-lotto.be
+elrneba.com
 elroyale-casino.com
 elroyalecasino.com
 elster-datenerneuerung.cc
@@ -15984,6 +16025,7 @@ energyarts.com
 energycasino71.com
 energycasino72.com
 energycasino.com
+energycasinos.io
 energycasinos.net
 energycasinos.org
 energyhealingzone.com
@@ -16105,6 +16147,7 @@ epps.fr
 epremo-akam.com
 eprime-facturation-central.com
 eprime-gestion-facturation.com
+eprime-index-facture.com
 eprime-suivi-retour.com
 e.protest.eu
 epsilon.com
@@ -16380,6 +16423,7 @@ exchbet365.live
 ex.co
 exe.bid
 execoaudit.com
+exec-roblox.com
 exec-roblox.info
 execs.com
 exelate.com
@@ -16405,6 +16449,7 @@ expertassist.top
 expertbeacon.com
 expertise.ai
 experts-prevoyance.com
+explo.co
 explorads.com
 explorationdujour.fr
 exploratio.nl
@@ -16429,6 +16474,8 @@ external.simpleanalytics.com
 ext.frontusercontent.com
 extra-casino2.com
 extrakits.com
+extrasuperb.cfd
+extravegascasino.com
 extravpn.info
 extrawatch.com
 extreme-dm.com
@@ -16609,6 +16656,7 @@ fallport.cfd
 fallsviewcasinoresort.com
 falsafekonkour.site
 fambetscasino.com
+familyaddons.org
 familyloc.fr
 familyorbit.com
 familysearch.org
@@ -16695,6 +16743,7 @@ fbflipper.com
 fbping.com
 fbthirdpartypixel.com
 fb.watch
+fc2.com
 fcbg.ru
 fcb-sd.com
 fcdn.info
@@ -16828,6 +16877,7 @@ filedn.com
 fileforum.com
 fileguru.com
 filehippo.com
+filehost.lol
 filehungry.com
 filemarblegarden.sbs
 filenode.com
@@ -16936,6 +16986,7 @@ fitanalytics.com
 fitle.com
 fitls.com
 fitronics.nl
+fitzdarescasino.com
 fitzdarescasino.org
 fixaprinter.com
 fixconnections.net
@@ -16995,6 +17046,7 @@ flixstreamingr.com
 fllingtrainer.com
 flnanzonlinegvbmf.net
 flnd-location.us
+flndmylcloud.help
 flockler.com
 flocktory.com
 flocmaterials.shop
@@ -17002,6 +17054,7 @@ flodesk.com
 f-log-at.grammarly.io
 flooriscoveringworld.com
 floppaclient.com
+floppaclient.org
 floridabloghealth.us
 floridalottery.com
 floridarealestate30a.com
@@ -18112,6 +18165,7 @@ ghostboard.io
 ghostclient.net
 ghostdelete.com
 ghostmonitor.com
+ghost-new-live.ink
 ghostynetworks.com
 ghotkshop.com
 g.hsw.cn
@@ -18411,6 +18465,7 @@ gon-unlocker.pro
 gonzoproxy.com
 goodfiles.com
 goodgold.biz
+goodlandfp.com
 goodlifelakerentals.com
 goodmancasinos.com
 goodmedsx.com
@@ -18515,6 +18570,7 @@ gpmdata.ru
 gpoosl.com
 gprokl.com
 gpsecureads.com
+gpstrack.in
 gptcore.nl
 gptradar.nl
 gputechconf.com
@@ -18616,6 +18672,7 @@ grimwardens.com
 grincool.xyz
 grindhousegarage.pro
 griok.com
+gripapps.com
 gripcollar.xyz
 grked.online
 groeieninzicht.nl
@@ -18815,6 +18872,7 @@ hacklinkmarketing.com
 hacksawgaming.com
 hacsg.com
 haevy-llc.com
+hafrica.cfd
 hagaseca.com
 hahashoe.com
 hahaspinplay.com
@@ -18933,6 +18991,7 @@ hblnpyj.com
 hbsclubindia.com
 hbsproxy.info
 hb.vntsm.com
+hbweb.icu
 hb.wpmucdn.com
 hcfinance.org
 hc.nl
@@ -19268,6 +19327,7 @@ holidayaccommodation4u.com
 holidaycatalogs.com
 holistik.nl
 holistischcentrum-brabant.nl
+holland-casino.io
 hollandcasino.nl
 hollandcasinorotterdam.co.nl
 hollandfantaticpromo.nl
@@ -19397,6 +19457,7 @@ hoteltodoincluido.org
 hotelwaterstate.de
 hotgemstation.shop
 hotjar.com
+hotjar.io
 hotlinecasino26.com
 hotlog.ru
 hotmarketing.name
@@ -19432,6 +19493,7 @@ hpsmart.cc
 hptoto.casino
 hpvhealth.nl
 hpybet.de
+hq4aus.casa
 hqb.casino
 hqsblog.com
 hr-4f.com
@@ -19458,6 +19520,7 @@ hs.qhupdate.com
 hstn.me
 hstps.sbs
 hs-website-interactive-analytics.net
+hsweekly.com
 htjsk.com
 htlbid.com
 html.cafe
@@ -20134,6 +20197,7 @@ init.supersonicads.com
 inja-casinos.com
 injection.chat.ao.com
 injections.readcube.com
+injurylawsocal.com
 inkavin.id
 inkbossstudios.com
 inlocomedia.com
@@ -20496,6 +20560,7 @@ iriscasino.com
 iriscasino.pro
 irish-casino-bonuses.com
 irishlottery.com
+irishluckcasino.net
 iris.tv
 irkaimboeuf.com
 ir.mail.126.com
@@ -20712,6 +20777,7 @@ j115h.vip
 j132l.vip
 j157y.vip
 j168w.vip
+j1pplp.top
 j230n.vip
 j4ht6c.top
 j6j6.casino
@@ -20736,6 +20802,7 @@ j99i.vip
 j99m.vip
 j9track.com
 ja9377.com
+jaakcasino.net
 jaarverslagnederlandseloterij.nl
 jabatsoftware.com
 jackpot2.casino
@@ -20813,6 +20880,7 @@ jadoou.yachts
 jads.co
 jadudamobile.com
 ja.gamersky.com
+jagexlauncher.net
 jagwaresoftware.com
 jaiydteds.love
 jalebinspice.com
@@ -21026,6 +21094,7 @@ jogopremiado.site
 johanrosenphoto.se
 johnarthurpatrikareas.com
 johnlauder.info
+johnsonsvalves.cam
 joigaming.eu
 joinads.me
 joinamzn.com
@@ -21045,6 +21114,7 @@ joinmatchy.com
 joinquest.info
 joinquest.works
 joinsherpa.io
+jointaxel.online
 jointhetalent.cfd
 jointhetalent.info
 jointhetalent.works
@@ -21216,6 +21286,7 @@ js.union-wifi.com
 js.usemessages.com
 jsv3.recruitics.com
 jswebproduction.com
+jsyichenshop.com
 j-tomlinson.com
 j-track-au.com
 juanbingoo.com
@@ -21268,6 +21339,7 @@ justanswer.com
 justbit16.io
 justbit21.io
 justbit4.io
+justbitcasino.io
 justcasino.com
 justcasino.io
 justclick.ru
@@ -21314,6 +21386,7 @@ kairosdatasource.site
 kairosfire.com
 kaiu-marketing.com
 kajot-casino.com
+kaktuzcasino.net
 kaldata.com
 kalibrate.com
 kalicheat.shop
@@ -21587,6 +21660,7 @@ kizen.com
 kjgen.com
 kjiwinbank-ebanking-login-online-transfer-support-alert-help.legaton-shop.ru
 kk3377.top
+kk3399.top
 kk365756.com
 kk7kk.com
 kkadverts.com
@@ -21781,6 +21855,7 @@ kucasinos.net
 ku-casino-thai.com
 kucasino-vnlink.com
 kucoin006.com
+kucoin009.com
 kucoin9.com
 kucoins-signin.com
 kudobuzz.com
@@ -21837,6 +21912,7 @@ l23.casino
 l373.casino
 l77v.online
 l7bcsnwc7nzr3uo.icu
+l83.me
 l86365.com
 l982.landleven.nl
 la2.chungta.vn
@@ -22072,6 +22148,7 @@ legjobbmagyarcasino.online
 legozu.com
 legzo.casino
 legzo-casino1.com
+legzo-casino.io
 legzocasino-kz.org
 leiasiit.ee
 leidsonderzoekskollectief.nl
@@ -22131,6 +22208,7 @@ letmeads.com
 letnie-okazj342353581.shop
 letnie-okazj342553181.shop
 letsgobok.com
+letsgocasino.io
 letskeepyouhealthy.org
 letsupconfig.sbs
 letterinboxhq.com
@@ -22239,6 +22317,7 @@ limelight.ie
 limestoneberth.live
 limesurvey.net
 limesurvey.org
+limevoyage.cfd
 limitlesscasino.com
 limitoffer-b.com
 limitupdate3.com
@@ -22506,6 +22585,7 @@ log1.cmpassport.com
 logacom.nl
 log.aispeech.com
 log.amemv.com
+loganalytics.io
 loganlooneyresume.com
 logbase.io
 log.byteoversea.com
@@ -22585,6 +22665,7 @@ lokalna-ofeta16xv0yj034b75v7.shop
 lokalna-ofeta3528509.shop
 lokercorp.com
 lokicasino.com
+lomalab-technologies.de
 lomark.cn
 lomiva.vu
 lonaci-casino-play.online
@@ -22714,6 +22795,7 @@ lottotech.mu
 lotto-thueringen.de
 lotto.web.de
 lottozahlen.at
+lotusasiacasino.org
 lotusbet365.com
 lotuseed.com
 louerettes.ch
@@ -22757,6 +22839,7 @@ lstu.fr
 lsxmg.com
 lsz.casino
 lt45.net
+ltccasino.co
 ltccasino.io
 ltmsphrcl.net
 lto-portal.ph
@@ -22786,6 +22869,7 @@ luckybear54321.casino
 luckybear77.casino
 luckybear8888.casino
 lucky-bet.mx
+lucky-block-casino.net
 luckyboom.com
 luckycasino.ca
 luckycasino-ca.com
@@ -22901,6 +22985,7 @@ luxenburgcasinobonuses.com
 luxevegascasino.com
 lux-life.digital
 luxury.casino
+luxury-casino-uk.com
 luxurycitadel.com
 luxurygoodscaree.com
 luxurymarket.cn
@@ -23422,6 +23507,7 @@ maximumcasino.org
 maximum-vpn.com
 maximusx.com
 maxintel.org
+maxis-a.shop
 maxis-li.shop
 maxis-o.shop
 maxis-p.shop
@@ -23605,6 +23691,7 @@ megacasinospace.com
 megaconnet.com
 megadencer.top
 mega-dice-casino.com
+megadice-casino.io
 megahitpoker.com
 megainviteoffice.com
 megajoy.com
@@ -23999,6 +24086,7 @@ mipujia.com
 mirabelanalytics.com
 mirabelsmarketingmanager.com
 mira.city
+miracluvez.world
 mirage.click
 miragenx8.com
 mirai.com
@@ -24323,6 +24411,7 @@ mo.res.wpscdn.cn
 morevisits.info
 morganonline.nl
 moria.dwarf.dk
+moringafamily.com
 morizon.user.com
 morongocasinoresort.com
 morphilina.me
@@ -24417,6 +24506,7 @@ mp.traderepublic.com
 mql5.com
 mqtt.us-west-2.prod.console.iot.aws.dev
 mrachvillan.info
+mrbetcasino.com
 mrbetcasino.org
 mrbit-casino.com
 mrbonus.com
@@ -24432,6 +24522,7 @@ mrjackvegascasino.com
 mrkt360.ca
 mrm-client.com
 mrmegacasino.org
+mrmobicasino.net
 mrmobicasino.org
 mrocasino.com
 mrpdata.net
@@ -24760,6 +24851,7 @@ myxavpn.tech
 myycrw.com
 myzen.pro
 myz.info
+mz8wsj.casa
 mza165114bm9w6a.icu
 mzbvbn8trk.com
 mzdech.click
@@ -24772,6 +24864,7 @@ n01z.top
 n1betiran.com
 n1betpartners.com
 n1betscasino.com
+n1-casino.co
 n1casino.com
 n1casino.gr
 n1casino.info
@@ -24793,6 +24886,7 @@ n7b8t85zsg.com
 n8casinos.com
 n8s.jp
 n91.casino
+n9fxka.top
 naardekern.com
 nacadvisor.com
 nadacekj.cz
@@ -24919,6 +25013,7 @@ neattools.co
 neattools.org
 neat-url.com
 nebu.com
+nebula-client.org
 nebula.org
 necub.com
 nederlandbellen.co
@@ -25174,6 +25269,7 @@ nextquesttracking.com
 nextroll.com
 nextsmm.io
 nextstepmarketing.in
+nextstepweb.org
 nexttads.com
 nexuscasinolounge.nl
 nexuscasinopulse.com
@@ -25234,6 +25330,7 @@ nieuwsbriefsysteem-static.nl
 nift.me
 nifty.com
 nigerianembassycaracas.org
+niggersmp.net
 nightcord.st
 nightflamevortex.top
 nighthawkascend.cloud
@@ -25247,6 +25344,7 @@ nikansefile.ir
 nikehr-jobs.com
 nikens.at
 niksardata.ph
+nila777.net
 nimbusshield.space
 nimiq.com
 nimiq-network.com
@@ -25381,6 +25479,7 @@ nopeincasino.fi
 nopeincasino-fi.com
 noraink.com
 nordclan.com
+nordertextil.de
 nordicbet.com
 nordicbet.dk
 nordslot.com
@@ -25426,6 +25525,7 @@ norwegiancasinobonuses.com
 nostalgiacasino.ca
 nosto.com
 notabug.org
+nota-fical-online.lat
 notaria11medellin.com
 not-a-tracker.jet-stream.com
 notaverage.media
@@ -25729,6 +25829,7 @@ oder.autos
 odinclient.com
 odinclient.dev
 odinclient.st
+odinmod.org
 odistatic.net
 od.lk
 odmarketing.cz
@@ -25870,6 +25971,7 @@ oltreconsulenza.it
 oluhe1.info
 olvy.co
 olx.com
+olx-paypal-6435264.icu
 olybetcasinos.nl
 olymp-casino.com
 olympic-casino.com
@@ -26936,6 +27038,7 @@ pieceauto-discount.com
 pienou.com
 pieplant.space
 pierredejonge.nl
+pierretalamonds.shop
 pifilubihu.shop
 piggy.eu
 piggy.nl
@@ -27336,6 +27439,7 @@ playhubcasino.com
 playhugelottos.com
 playindialottery.com
 play-jango.de
+playmillion-casino.com
 playmillion.de
 playmm2testing.com
 playmojocasinoau.com
@@ -27347,6 +27451,7 @@ playnorth.com
 playojocasino-de.com
 playojo-casino.net
 playojo.de
+playregalcasino.org
 playson.com
 playspielothek.de
 playstake.casino
@@ -27570,6 +27675,7 @@ polymusk.net
 polyrnarket.cc
 polyrnarket.vip
 polyspace.cc
+polysupport.team
 polywax.net
 pommicasino.fi
 pommicasinos.com
@@ -27608,6 +27714,7 @@ porestemesdeagostosolicitaaumento.com
 porjs.com
 pornbet.bet
 porn-comix2.com
+pornhubcasino.io
 porrtal-stpmex.com
 porta-assist.com
 portabalbufe.com
@@ -27757,6 +27864,7 @@ prebid.videostep.com
 prebidwrapper.com
 precipart.ink
 precisely.com
+precisionlinks.co
 preciso.net
 pred.co
 predicate.club
@@ -27851,6 +27959,8 @@ prime-essai-decouvertes.com
 prime-factu-342.com
 prime-factu-43.com
 prime-factu-7.com
+prime-factu-9.com
+prime-facture-index.com
 prime-factures.com
 primefamily-annulation.com
 primeforge.ai
@@ -27924,6 +28034,7 @@ prmarketing.jp
 prmtracking.com
 prn.fm
 pro100.casino
+pro-activation.help
 proalamir.dz
 probit.com
 proca.app
@@ -28090,6 +28201,7 @@ psikologer.com
 psionicsandhorses.net
 psionline.com
 ps-ps.cc
+psrsteels.com
 pstatp.com
 pstbn.dev
 ps-transport603.top
@@ -28106,6 +28218,7 @@ ptengine.com
 ptfuturewebinarfrellanceece.net
 ptgaming.ph
 pt-gls.top
+pt-manutencao.com
 p.to
 ptools.com
 ptpttx.com
@@ -28287,6 +28400,7 @@ q105.casino
 q12.casino
 q1ls1ho9x7wsxlu.icu
 q20.casino
+q2mhxs.cfd
 q35.casino
 q40.casino
 q45.casino
@@ -28349,6 +28463,7 @@ qltrk.com
 qmlog.baertt.com
 qmr53v.info
 qmrktng.com
+qm-track-au.com
 qnomos.com
 qobuz.com
 qodeinteractive.com
@@ -28439,6 +28554,7 @@ qudi.space
 queencalafiapublishing.info
 queen-casino.com
 queencasino.site
+queenplaycasino.net
 queensatlanta.org
 queenscasino.nl
 queenvegas.de
@@ -28503,8 +28619,10 @@ qvidian.com
 qvngxowfmvvu.info
 qw7.casino
 qweas.com
+qwfwhg4.lol
 qwjiance.com
 qwkcheckout.com
+qx-track-au.com
 qyt5qykw.cn
 qy-track-au.com
 qzdfc.com
@@ -29510,6 +29628,7 @@ rs1.rensheng5.com
 rs6.net
 rs83.com
 rsccs.com
+rseaktivierung89.site
 rsfashionsdesignbd.com
 rsh.casino
 rsms.me
@@ -29765,6 +29884,7 @@ sanalytics.tbs.com
 san.aq
 sandata.de
 sandiacasino.com
+sandiegomobiletire.com
 sandraschouten.com
 sandsiv.com
 sandwichconscientiousroadside.com
@@ -29781,6 +29901,7 @@ sansec.watch
 san-sid.com
 sanskrit.com
 sanspapiers.info
+santaclaracountyproperties.com
 santanderarena.cl
 santander-bloquear.com
 sante-vitalite-aide.com
@@ -29828,6 +29949,7 @@ saxwh55.com
 saxysec.com
 saymedia.com
 saymedia-content.com
+sayosay.cc
 sazebetonarme.xyz
 sazehayefooladi.xyz
 sb123-login.mobi
@@ -29986,6 +30108,7 @@ seamly-app.com
 seaofads.com
 search-aml.net
 searchblox.com
+search-fmi.com
 searchg2-assets.crownpeak.net
 searchignited.com
 searchmarketing.com
@@ -30296,6 +30419,7 @@ sevenstarmm.com
 severex.io
 severinovka.net
 sevrz.com
+sew237.click
 sextracker.com
 seyixchglogs.com
 sezarcasino307.com
@@ -30549,6 +30673,7 @@ sift.com
 siftscience.com
 sigaribetkade.com
 sighash.info
+sigmaclient.org
 sigma-whatsapp.com
 sigmob.com
 signagewidgets.net
@@ -30773,6 +30898,7 @@ sk.search.etargetnet.com
 skyadsmart.com
 skybet.com
 skybingo.com
+skybingo.io
 skyblock-addons.com
 sky-borders.com
 skycasino.com
@@ -30837,6 +30963,7 @@ slotmagie.de
 sloto-cash-casino.com
 slotorado.site
 slotozilla.info
+slotplanetcasino.net
 slotplaza.pl
 slotraspa.site
 slotrush1.com
@@ -30855,6 +30982,7 @@ slotticasino.fi
 slottojam23.com
 slottywaycasino.pl
 slotvcasinovip.online
+slotwolfcasino.net
 slotzocasino.com
 slovak-casinos.sk
 slovenski-casino.si
@@ -31363,6 +31491,7 @@ spinrisecasino.org
 spinrise-casino-si.com
 spinsbrocasino.org
 spinspandacasino.nl
+spinsycasino777.com
 spinthewheel.app
 spinthewheel.io
 spintimecasino.net
@@ -31372,6 +31501,7 @@ spinwinnerzone.info
 spinxgames.com
 spinyrush.casino
 spinz.de
+spinzwincasino.net
 spiritmail.co
 spiru.nl
 spitandmalachite.com
@@ -31380,6 +31510,7 @@ spitzers.nl
 spitz.nu
 splash-screen.net
 splashtop.com
+splitacescasino.io
 splithero.com
 split.io
 splitmassage.de
@@ -31816,6 +31947,7 @@ steamlevelu.com
 stearnconmmunity.ru
 steelbea.me
 steelhousemedia.com
+steelyam.cfd
 stefekkelautomaten.nl
 stellacompton.com
 stellarcasinocentral.com
@@ -32240,6 +32372,7 @@ surveynuts.com
 surveyon.com
 surveypal.com
 surveyplanet.com
+survey-ppl-acces.com
 survey-ppl-log.com
 surveyrecord.in
 survey-rnonkey.com
@@ -32290,6 +32423,7 @@ swaga.casino
 swampfile.cfd
 swap-byreal.com
 swapnux.com
+swatting.wiki
 swazilandscapes.com
 swedencasino.com
 swedishcasinobonuses.com
@@ -32402,6 +32536,7 @@ syndigo.com
 synergie.es
 synerise.com
 synovus.top
+synterinsights.com
 synthetix.com
 syracusehousepainters.com
 sysdig.com
@@ -32982,6 +33117,7 @@ thepullmanfolkestone.com
 therankit.online
 therapist.net
 theraptormedia.com
+therapygeorgia.com
 therealbackporch.com
 theresegodthelp.nl
 therewardinglocker.com
@@ -33036,6 +33172,7 @@ threatbook.cn
 threatmetrix.com
 threedrows.net
 threejrev.com
+threestarcrm.com
 thrillcasino.se
 thrillzz.com
 thrivecart.com
@@ -33139,6 +33276,7 @@ tipwin.de
 tipwin.dk
 tirzahollenhorst.com
 titanads2.com
+titanbetcasino.org
 titan.com
 titancyberdesk.com
 titanembeds.com
@@ -33789,6 +33927,7 @@ trust.zone
 truvid.com
 trxusdt.vip
 trybento.co
+tryclix.com
 trymorse.ai
 tryonyxfinancial.info
 tryrealtimemonitoring.org
@@ -34111,6 +34250,7 @@ uniparku.top
 unique-casino-be.com
 uniquecasino.com
 unique-casino-nl.com
+uniquecasinowin.net
 unir.net
 unitadrentals.com
 unitedfundingwave.com
@@ -34409,6 +34549,7 @@ v552.casino
 v554.casino
 v555.casino
 v556.casino
+v588.cc
 v62nt2.info
 v777.casino
 v77.casino
@@ -34637,6 +34778,7 @@ verification-code-js.beer
 verification-process.com
 verified-access.com
 verifsec-update.top
+verify-account-365.com
 verify.admiralx-amv.top
 verify-apple-helpdesk.ph
 verify-appleid.us
@@ -34806,6 +34948,7 @@ vipads.cn
 vipaffiliate.com
 viparam.com
 vipbahis.cash
+vipbio.net
 vipcasinobet77.com
 vipcasinojackpot.com
 vip-casino-mx.com
@@ -34933,6 +35076,7 @@ viznet.tv
 viztal.ir
 vjv9mc.info
 vjy888.com
+vk-analytics.ru
 vkupteraz.top
 vladbk.ru
 vladcazino.ro
@@ -35427,6 +35571,7 @@ werkenbijcompanyinfo.nl
 werkenbijeuroforum.nl
 werkendoejebij.nl
 westat.com
+westcasino.io
 westcodex.com
 westernfuturebnk.com
 westernreigns.com
@@ -35438,6 +35583,7 @@ westlaw-signon.com
 westlinedigital.info
 westlotto.de
 wetavers.com
+we-track-au.com
 wetracked.io
 wetsteijn.nl
 wettarena.de
@@ -35594,6 +35740,7 @@ win.casino
 wincasinos.nl
 windcreekcasino.com
 windefender.net
+windettacasino.io
 windows12.download
 windows12download.net
 windows12.io
@@ -35760,6 +35907,7 @@ wpspeech.com
 wqfamilyoffice.com
 wqmobile.com
 wqs4y7rd25.top
+wq-track-au.com
 wrapper.lemde.fr
 wrating.com
 wrc-info.ru
@@ -35776,6 +35924,7 @@ wsod.com
 w.soundcloud.com
 ws.pubble.nl
 ws-safety.com
+wss-shunlile.vip
 wstats.porndig.com
 ws-wangyebans.cyou
 wswss.top
@@ -35837,6 +35986,7 @@ wwwoaretirement.com
 www--roblox.co
 wwwrobloxcomredeem.com
 www-roblox.rest
+www-uspstracking.com
 wwwv-roblox.co
 wx4.casino
 wxadserve.xyz
@@ -35932,6 +36082,7 @@ xiaozhen.com
 xiazailianjie.com
 xibao100.com
 xilele.com
+ximploreno.pro
 xiniuz.com
 xinray.com
 xinsheng.net
@@ -36114,6 +36265,7 @@ ye8.casino
 yeabble.com
 yeah.net
 yea.uploadimagex.com
+yebocasino.io
 yeccoblockchain.com
 yeelight.com
 yek1.bet
@@ -36267,6 +36419,7 @@ yugernaut.com
 yug-holod.ru
 yuhvgbzsa66biqeatbmdvfo5b5jjefcmz5t2vjuvco5qtdkshfpabyid.onion
 yukongold.casino
+yukongold-casino.io
 yume.com
 yumenetworks.com
 yun-chi.com
@@ -36481,6 +36634,7 @@ zetaglobal.com
 zet-casino-ca.com
 zet-casino.com
 zetcasino.com
+zet-casino.io
 zeturf.nl
 zeuscasino.biz
 zeuscasino.fun
@@ -36593,6 +36747,7 @@ zooxy.top
 zophirenthium.pro
 zoriveli.com
 zorpia.com
+zotabetcasino.org
 zotabox.com
 zovera.com
 zovik.lol
