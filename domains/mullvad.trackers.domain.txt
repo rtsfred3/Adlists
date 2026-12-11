@@ -1,4 +1,4 @@
-# Generated at 2026-12-10 08:00:46 UTC
+# Generated at 2026-12-11 08:00:51 UTC
 # 
 # Sources:
 # https://v.firebog.net/hosts/Easyprivacy.txt
@@ -6779,7 +6779,6 @@ app.learn.ioninteractive.com
 app.learn.mindjet.com
 app.learn.rasmussen.edu
 app.learnz.hu
-applemediaservices.com
 applets.ebxcdn.com
 app.levi.com
 apple.www.letv.com
