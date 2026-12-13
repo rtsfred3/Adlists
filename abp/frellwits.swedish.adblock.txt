@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-12 08:00:14 UTC
+! Generated at 2026-12-13 08:00:26 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt
 ! 
@@ -1079,6 +1079,7 @@
 ||umami.nordiskehandel.cloud^
 ||u.openx.net^
 ||upsales.com^
+||utmmanager.net^
 ||utt.impactcdn.com^
 ||valentinosverige.com^
 ||vg02.met.vgwort.de^
