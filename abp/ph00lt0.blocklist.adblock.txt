@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-27 08:00:23 UTC
+! Generated at 2026-12-28 08:00:17 UTC
 ! 
 ! Sources: https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt
 ! 
@@ -350,6 +350,7 @@
 ||10eurobonus.casino^
 ||10i.casino^
 ||10jv.casino^
+||10mgtowrules.men^
 ||10praktischetips.nl^
 ||10t.casino^
 ||10up.com^
@@ -5826,6 +5827,7 @@
 ||akacdn.co^
 ||akademia-kuhni-mebel.ru^
 ||a.kajgana.com^
+||akamai360.net^
 ||akamai.smartadserver.com^
 ||akamaistream.net^
 ||akamsaccountrecovery.com^
@@ -9318,6 +9320,7 @@
 ||bosch-so.com^
 ||boshava.mk^
 ||bosku21.xyz^
+||bosslevel.win^
 ||bossprotect.com^
 ||bostadslistan.se^
 ||bostadsportal.se^
@@ -15869,6 +15872,7 @@
 ||ectreatment.com^
 ||ecwoncasino.com^
 ||edareumumi.xyz^
+||edatop.top^
 ||edcare.eu^
 ||edctgwib2n5l34t525zkxqzk5bqb6e5il2yiq5r6zu7gtlxa4uosn3qd.onion^
 ||edenelixer.nl^
@@ -30773,6 +30777,7 @@
 ||sedg.info^
 ||seducingdelirium.surf^
 ||seebug.org^
+||seed4.me^
 ||seeding-alliance.de^
 ||seedream40.com^
 ||seedtag.com^
@@ -32299,6 +32304,7 @@
 ||ssx3.casino^
 ||st11.casino^
 ||staatsloterijtrekking.nl^
+||stabledomains.net^
 ||stableproxy.space^
 ||staccarparts.com^
 ||stackadapt.com^
@@ -34174,6 +34180,7 @@
 ||top-shop.ru^
 ||topsmagnificentgrade.com^
 ||topsoftwaredevelopmentcompany.com^
+||topsouthafrica.vip^
 ||topspin.npo.nl^
 ||topstukkendepodcast.nl^
 ||topstyle.me^
