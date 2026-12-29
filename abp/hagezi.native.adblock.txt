@@ -1,5 +1,5 @@
 [Adblock Plus]
-! Generated at 2026-12-28 08:00:28 UTC
+! Generated at 2026-12-29 08:00:23 UTC
 ! 
 ! Sources:
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt
@@ -373,6 +373,7 @@
 ||am-ad-lgsmartad-com.aws-prd.net^
 ||a.market.xiaomi.com^
 ||am-rdx2-lgtvsdp-com.aws-prd.net^
+||ams-howl.api.intl.miui.com^
 ||analytics16-normal-alisg.tiktok.com^
 ||analytics16-normal-alisg.tiktok.com.edgesuite.net^
 ||analytics16-normal-no1a.tiktokw.eu^
@@ -488,6 +489,8 @@
 ||api.mintbrs.intl.miui.com^
 ||api.miui.security.xiaomi.com^
 ||api.muc.intl.miui.com^
+||api.newsfeed.intl.miui.com^
+||api-partners.kindred.co^
 ||api-rec.stellar.intl.miui.com^
 ||api.runestone.samsung.com^
 ||api.sec.miui.com^
@@ -1243,6 +1246,7 @@
 ||events.miui.com^
 ||events-sandbox.data.microsoft.com^
 ||events-sandbox.data.msn.com^
+||events.viuing.io^
 ||event-tracking.samsung.com^
 ||ex-adreq-asia.vivoglobal.com^
 ||ex-adreq-in.vivoglobal.com^
@@ -1646,6 +1650,7 @@
 ||in-ctdbpnrt-stsdk.vivoglobal.com^
 ||in-ctdbprt-stsdk.vivoglobal.com^
 ||inc-visio-telemetry.officeapps.live.com^
+||ind-howl.api.intl.miui.com^
 ||india.miui.com^
 ||in-domaincfg.vivoglobal.com^
 ||in-errup.vivoglobal.com^
@@ -1755,6 +1760,8 @@
 ||jupiter.intl.sys.miui.com^
 ||jupiter.rus.sys.miui.com^
 ||jupiter.sys.miui.com^
+||kaikai-now.eu.cosmose.co^
+||kaikai-now.sg.cosmose.co^
 ||ke-ad-lgsmartad-com.aws-prd.net^
 ||ke-info-lgsmartad-com.aws-prd.net^
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
@@ -2037,6 +2044,7 @@
 ||log-i18n.tiktokv.com^
 ||log-lf.snssdk.com^
 ||log-lq.snssdk.com^
+||log.lscreenc.com^
 ||log-phx.tiktokv.com^
 ||log-ru.tiktokv.com^
 ||logs.appsource.microsoft.com^
@@ -2326,8 +2334,6 @@
 ||mistat.xiaomi.com^
 ||mistat.xiaomi.com.download.ks-cdn.com^
 ||mistat.xiaomi.com.mgslb.com^
-||miui-l7-data-other-c3.pt.miui.com^
-||miui-l7-data-other.pt.miui.com^
 ||miui.net^
 ||mk-ad-lgsmartad-com.aws-prd.net^
 ||mk-info-lgsmartad-com.aws-prd.net^
@@ -2452,6 +2458,7 @@
 ||mon-va.capcutapi.com.ttdns2.com^
 ||mon-va.tiktokv.com^
 ||mon-va-useast2a.byteoversea.com^
+||mos-howl.api.intl.miui.com^
 ||mqs-log.miui.com^
 ||mr-ad-lgsmartad-com.aws-prd.net^
 ||msads.net^
@@ -3285,6 +3292,7 @@
 ||sg.ekatox.com^
 ||sg-info-lgsmartad-com.aws-prd.net^
 ||sgp-api.xmpush.global.xiaomi.com^
+||sgp-howl.api.intl.miui.com^
 ||sg-rdx2-lgtvsdp-com.aws-prd.net^
 ||sgtus1-excel-telemetry-vip.officeapps.live.com^
 ||sgtus1-powerpoint-telemetry-vip.officeapps.live.com^
@@ -3393,6 +3401,7 @@
 ||storedl3f.nearme.com.cn^
 ||storedl4f.nearme.com.cn^
 ||storedl5f.nearme.com.cn^
+||stream.feedcoopapi.com^
 ||stream.snssdk.com^
 ||stsdk.vivoglobal.com^
 ||st-sl.vivoglobal.com^
