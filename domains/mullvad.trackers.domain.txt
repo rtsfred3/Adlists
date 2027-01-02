@@ -1,4 +1,4 @@
-# Generated at 2027-01-01 08:00:46 UTC
+# Generated at 2027-01-02 08:00:52 UTC
 # 
 # Sources:
 # https://v.firebog.net/hosts/Easyprivacy.txt
@@ -4469,6 +4469,7 @@ adb.toggoeltern.de
 adc-js.nine.com.au
 adcontroll.com
 ad.daum.net
+adddiv.com
 addefend-platform.com
 addictedattention.com
 addmoves.com
@@ -6229,6 +6230,7 @@ answerswave.com
 ans.worldbaseballclassic.com
 ans.yesnetwork.com
 antblz.mediaworld.it
+antcarter.com
 an.theblaze.com
 antibot.wildberries.ru
 antico.openapp.link
@@ -6291,6 +6293,7 @@ a.perfumesclub.pl
 a.perfumesclub.pt
 aperio.leicabiosystems.com
 ape-tagit.timeinc.net
+apextheme.com
 apfbrk.butorline.hu
 apharponloun.com
 ap.hibbett.com
@@ -8177,6 +8180,7 @@ beautifulrope.com
 beautylulu.com
 bebpon.zetronix.com
 becanium.com
+becksted.net
 becomemummy.com
 beddingdownbaby.com
 bedsberry.com
@@ -8313,6 +8317,7 @@ bi.irisdating.com
 bijkep.hotelesestelar.com
 bijouxbee.com
 bikeexerciser.com
+bikenapped.com
 bikeparade.net
 bikepaws.com
 bikesboard.com
@@ -8328,6 +8333,7 @@ bi-metrics.aramuz.net
 biminibliss.rwbimini.com
 binarycrest.com
 binarykite.com
+binaryshine.com
 bingads.microsoft.com
 bingads.trafficmanager.net
 binocule21c.merriam-webster.com
@@ -8552,6 +8558,7 @@ boringberry.com
 boringpirate.com
 bossadmin.pandora.xiaomi.com
 boss.openapp.link
+botanicalray.com
 bot.asksyllable.com
 botb.rtl2.de
 bot.cdn.adeo.cloud
@@ -8770,6 +8777,7 @@ br.eml.walgreens.com
 brespark.eccocar.com
 brevnet.eccocar.com
 brewthing.com
+brewtropic.com
 brfeneval.eccocar.com
 brfree2move.eccocar.com
 brgoazen.eccocar.com
@@ -9001,6 +9009,7 @@ butlercc.actonservice.com
 butterbulb.com
 butterburst.com
 buttonladybug.com
+buyerlogy.com
 buyer.okiela.com
 buzzaoutlet.com
 buzzfry.com
@@ -9134,6 +9143,7 @@ camagess.carte-gr.total.fr
 ca.mattamyhomes.com
 c.amazinglybrilliant.com.au
 c.amazon-adsystem.com
+camelean.com
 camel.headfarming.com
 camelsfestival.com
 camelspark.com
@@ -9227,6 +9237,8 @@ carbongarden.net
 carburanalyticsspace.carte-gr.total.fr
 carburez-a-l-emotion.carte-gr.total.fr
 carcheetah.com
+carconqueror.com
+cardcolleague.com
 cardcoyote.com
 cardexchanges.carte-gr.total.fr
 card.getgifted.com
@@ -9235,6 +9247,7 @@ cardmanor.com
 cardmethod.com
 card.pingpro.com
 cardproducer.com
+cardscouting.com
 ca-rdx2-lgtvsdp-com.aws-prd.net
 careerconnect.epoise.com
 careers.coniferhealth.com
@@ -9367,6 +9380,7 @@ cdn7.baunetz.de
 cdn.9gtb.com
 cdn-a.amazon-adsystem.com
 cdn-a.raptor.digital
+cdn.arborai.xyz
 cdn.arcstudiopro.com
 cdna.sec.miui.com
 cdn-channels-pixel.ex.co
@@ -9579,6 +9593,7 @@ circlelevel.com
 circle.pandasuite.io
 ci-rdx2-lgtvsdp-com.aws-prd.net
 cisco-eagle.actonservice.com
+cispromos.com
 cis.schibsted.com
 ciszhp.finanzfrage.net
 ciszhp.gesundheitsfrage.net
@@ -10838,6 +10853,7 @@ count.yandeg.ru
 couponbright.com
 couponrail.com
 courageousbaby.com
+coursecolors.com
 co-vcode-api.vivoglobal.com
 co-vcode-od.vivoglobal.com
 co-vcode-or.vivoglobal.com
@@ -11452,6 +11468,7 @@ dancingmarmot.com
 dandydune.com
 dandyglow.com
 da.netease.com
+dangaholiday.com
 danielsmoving.actonservice.com
 danv01ao0kdr2.cloudfront.net
 dap.hindustantimes.com
@@ -12711,6 +12728,7 @@ distributiontomatoes.com
 distributors.balluff.com
 disturbedquiet.com
 dit.whatsapp.net.iberostar.com
+divadd.com
 diypxh.tillys.com
 djbztw.marimekko.com
 djmzap.gamivo.com
@@ -13077,6 +13095,7 @@ d.uni-medias.com
 dup.baidustatic.com
 duprelogistics.actonservice.com
 duqqrl.jefchaussures.com
+durablepromo.com
 durchsichtig.xyz
 durst-group.actonservice.com
 dusthorses.com
@@ -14390,6 +14409,7 @@ esqxrp.bonprix-fl.be
 es-rdx2-lgtvsdp-com.aws-prd.net
 esri.nl.actonservice.com
 es-sa.siemensplmevents.com
+essaychambers.com
 essaygiants.com
 essayplanet.com
 essayspin.com
@@ -15164,6 +15184,7 @@ fire.solutions.jci.com
 fireworkcamp.com
 firmasset.com
 firstendpoint.com
+firsthoodie.com
 firsthoughtstudios.com
 firstpac.actonservice.com
 firstparty1.dentsplysirona.com
@@ -15422,6 +15443,7 @@ fourmtagservices.appspot.com
 fourpawsahead.com
 fourtimessmelly.com
 foxlagoon.com
+foxstacks.net
 foxt.actonservice.com
 foxtinfo.foxt.com
 fpa-cdn.adweek.com
@@ -15571,6 +15593,7 @@ frog.editorx.com
 froglytics.eventfrog.ch
 frog.yuanfudao.com
 fromhttptohttps.atea.fi
+fromscratchmag.com
 frontier100-normal-alisg.tiktokv.com
 frontier100-normal.tiktokv.com
 frontier100-normal-useast1a.tiktokv.com
@@ -15695,6 +15718,7 @@ fullpeek.com
 fullrestore.net
 fulmar.net.anwalt.de
 fumblingform.com
+funbabyshower.com
 functionalcrown.com
 functionalfeather.com
 fundguidebook.com
@@ -15901,6 +15925,7 @@ gecko-v2-boot.capcutapi.com
 gedozw.autoscout24.cz
 geekactive.com
 geekbackyard.com
+geekexcess.com
 gefkkw.cyberport.de
 ge-info-lgsmartad-com.aws-prd.net
 gejzgq.gehaltsvergleich.com
@@ -16176,6 +16201,7 @@ gkopqp.coccodrillo.eu
 gk.sina.cn
 gksqdt.reitmans.com
 gl5g98t0vfjb.panprices.com
+gladiatordab.com
 gladysway.com
 glamhawk.com
 glamipixel.com
@@ -17149,6 +17175,7 @@ hasslefree.redwingshoes.com
 hauhws.asgoodasnew.de
 hauixd.halistores.com
 hauzdj.quellogiusto.it
+haverooms.com
 haxdym.min-breeder.com
 hayweb.net
 hazawl.veke.fi
@@ -17265,6 +17292,7 @@ hesconet.actonservice.com
 hesprh.sony.jp
 heuida.shopafrm.com
 hevqaz.submarino.com.br
+hexcask.com
 heyaxr.fashiondays.bg
 heycomputers.com
 heycrate.com
@@ -19421,6 +19449,7 @@ install.playgpl.com
 install.pranavconstructions.com
 install.xchange.sabx.com
 instantfox.co
+instassociate.com
 in-st-exappupgrade.vivoglobal.com
 in-stsdk.vivoglobal.com
 insulatech.com
@@ -20182,6 +20211,7 @@ key2.actonservice.com
 keyade.alltricks.fr
 keyade.ooreka.fr
 keyade.uniqlo.com
+keyclubs.com
 keyes.myre.io
 keymono.net
 keynotegroup.actonservice.com
@@ -24165,6 +24195,7 @@ masternaut.actonservice.com
 mastertag.kpcustomer.de
 mastertag.q-sis.de
 match2one.net
+matelike.com
 materialisticmoon.com
 materialmilk.com
 materialparcel.com
@@ -28500,6 +28531,7 @@ paa-reporting-advertising.amazon
 pabgey.siepomaga.pl
 package.box.xiaomi.com
 package.cdn.pandora.xiaomi.com
+packetgarden.com
 pacstainless.actonservice.com
 pac.thescottishsun.co.uk
 pac.thesun.co.uk
@@ -28979,6 +29011,7 @@ piquantprice.com
 piquantvortex.com
 pirateclan-alternate.kano.link
 pirateclan.kano.link
+piratekarma.com
 pirounakia.openapp.link
 pitapan.openapp.link
 pitatisisminis.openapp.link
@@ -28986,6 +29019,7 @@ pitcher.actonservice.com
 pi.technik3d.com
 pitmanmusic.com
 pittaking.openapp.link
+pitykitty.com
 pivotfresh.com
 pivotpointsecurity.actonservice.com
 pix.airbusgroup.com
@@ -29308,6 +29342,7 @@ pl.tv.global.mi.com
 pluckypocket.com
 pluckyzone.com
 pluggedlabs.com
+pluginsforyou.com
 plugs.jameco.com
 plusavecmoins.adp.ca
 pluto.smallpdf.com
@@ -29531,6 +29566,7 @@ primavera.actonservice.com
 prime.net.jumia.co.tz
 princessbeak.com
 pr-info-lgsmartad-com.aws-prd.net
+printasylum.com
 priority-app.hotdoc.com.au
 prism.drivingkyoto.com
 prism.feurer-network.ch
@@ -29782,6 +29818,7 @@ puppiesart.com
 pu.pretunique.fr
 purcartz.com
 purebloom.net
+puritytowers.com
 purple-hit.com
 purple.mongodb.com
 purpletalk.actonservice.com
@@ -29856,6 +29893,7 @@ pylon.micstatic.com
 p.yotpo.com
 pyouad.autonvaraosat24.fi
 pyqfjx.medwing.com
+pyramidarts.net
 pyrexar.actonservice.com
 pyrkxp.novafotograf.com
 pytxsn.najlacnejsisport.sk
@@ -30657,6 +30695,7 @@ retrack.q-divisioncdn.de
 retrievemint.com
 retrocrypt.com
 retrorays.com
+retrorecap.com
 reuniondepadres.unisabana.edu.co
 reverb.digitalviscosity.com
 reversetickets.com
@@ -31077,6 +31116,7 @@ ru-register.xmpush.global.xiaomi.com
 ru-romsp-unifyconfig.vivoglobal.com
 ru-ru.siemensplmevents.com
 rus.foreign.coloros.com
+rushkit.net
 rus.miui.com
 rus-service-eu.allawnos.com
 rus-service-in.allawnos.com
@@ -31908,6 +31948,7 @@ sc.cmt.com
 sc.coutts.com
 sc.cvent.com
 sc.disneylandparis.com
+s-cdn.anthropic.com
 scdn.literatur-couch.de
 sc.doctorwho.tv
 scenicapparel.com
@@ -32674,6 +32715,7 @@ sec.wolterskluwerfs.com
 sedge.aarp.org
 sedge.nfl.com
 sedgwickpooling.sedgwick.com
+seecoderun.com
 seedscissors.com
 seekingdreams.com
 seekingquest.com
@@ -32799,6 +32841,7 @@ senior-systems.actonservice.com
 senlvg.secretsdujeu.com
 senscal.com
 sense.cliexa.com
+sensorysurvey.com
 sentiment.icis.com
 sentinelp.com
 sentrymagic.com
@@ -33104,6 +33147,7 @@ shiveringspot.com
 shiverscissors.com
 shjwhv.falsepeti.com
 s.hm.com
+shoalgames.com
 shockinggrass.com
 shockingship.com
 shoeboxclubhouse.com
@@ -33147,6 +33191,7 @@ sidebar-apps-sg.allawnos.com
 siderain.com
 sidetrades.com
 sid.nordstrom.com
+sierraflow.net
 sierrakermit.com
 siewmi.uncommongoods.com
 sig.ig.com
@@ -33353,6 +33398,7 @@ smartcardf.apps.coloros.com
 smartcardf-eu.apps.coloros.com
 smart-data-systems.com
 smartiwheel.com
+smartlifecafe.com
 smartmetrics.co.uk
 smartworksforme.actonservice.com
 smartytouch.co
@@ -36957,11 +37003,13 @@ specialevent.informaengage.com
 specialreview.net
 specialscissors.com
 specialtypin.com
+specialyeti.com
 speciesjewelry.com
 sp.ecosia.org
 spec-sensors.actonservice.com
 spectacularstamp.com
 spectrum.gettyimages.com
+speedhelper.com
 speedmethod.com
 speedtrap.shopdirect.com
 speedyfox.io
@@ -39268,6 +39316,7 @@ supportwaves.com
 supvka.colancolan.com
 surfacesmedia.com
 surfform.com
+surfingfor.com
 surfshark.events
 surftogether.net
 suriwl.petsmart.com
@@ -40522,12 +40571,14 @@ thoseshades.com
 thoughtlessknot.com
 thraka.openapp.link
 th-rdx2-lgtvsdp-com.aws-prd.net
+threeaxioms.com
 threechurch.com
 threetruck.com
 thriftyguru.com
 thrillasoft.com
 thrive.metagenics.com
 thrivingmarketplace.com
+thrownstone.net
 thsnvv.hollywoodschaukel-paradies.de
 thtk.temu.com
 th.tv.global.mi.com
@@ -41012,6 +41063,7 @@ toonboomanimation.actonservice.com
 top3.inhaabit.com
 topcrazypress.com
 top.elec.ru
+topfishingadvice.com
 top-fwz1.mail.ru
 topicalcartel.com
 topicjungle.com
@@ -44078,6 +44130,7 @@ t.wayfair.co.uk
 t.wayfair.de
 tw.cx
 twdhec.marioeletro.com
+tweetbuddy.com
 tweetdeck.net.anwalt.de
 twelvedawn.com
 twentyerr.com
@@ -45130,6 +45183,7 @@ verybark.com
 verybinary.com
 verybouncy.com
 veselchaga.link
+vesselposition.com
 vetsource.actonservice.com
 ve.velocityclinical.com
 vewbab.entertainmentearth.com
@@ -45281,6 +45335,7 @@ visit-prod-us.occa.ocs.oraclecloud.com
 visit.sendheirloom.com
 visit-server.inmobi-choice.io
 visit.tenplay.com.au
+visitthefix.com
 visma.e-conomic.dk
 vismaturva.visma.fi
 visor.sberbank.ru
